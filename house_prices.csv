@@ -1,0 +1,1001 @@
+city,property_type,area_sqft,bedrooms,bathrooms,age_years,floor,distance_to_center_km,parking_spaces,furnishing,gated_society,near_metro,price_lakh,segment
+Bengaluru,Apartment,760,1,1,9,14,10.7,2,Semi-Furnished,No,No,92.2,Budget
+Pune,Apartment,1400,3,3,11,3,2.4,1,Semi-Furnished,Yes,Yes,154.5,Mid-range
+Mumbai,Apartment,700,1,1,21,8,13.6,0,Semi-Furnished,No,No,90.5,Budget
+Bengaluru,Apartment,1010,2,3,4,3,2.2,0,Semi-Furnished,Yes,Yes,158.3,Mid-range
+Ahmedabad,Apartment,910,3,2,2,4,12.9,1,Unfurnished,No,No,73.3,Budget
+Mumbai,Apartment,1150,2,2,13,5,6.7,1,Unfurnished,Yes,Yes,139.9,Mid-range
+Bengaluru,Villa,2450,5,4,5,1,5.2,3,Semi-Furnished,No,No,285.3,Premium
+Bengaluru,Apartment,1010,2,2,5,12,15.9,2,Unfurnished,Yes,Yes,142.0,Mid-range
+Ahmedabad,Independent House,1690,3,3,11,0,7.7,0,Unfurnished,No,Yes,137.5,Mid-range
+Hyderabad,Apartment,860,2,2,17,5,10.3,2,Furnished,Yes,Yes,113.1,Mid-range
+Pune,Independent House,2020,3,3,16,2,3.2,0,Semi-Furnished,Yes,No,197.4,Premium
+Mumbai,Apartment,1180,3,4,8,25,23.0,0,Unfurnished,Yes,Yes,136.1,Mid-range
+Bengaluru,Apartment,1070,2,2,36,8,11.0,1,Unfurnished,Yes,Yes,117.1,Mid-range
+Bengaluru,Villa,2560,6,5,10,2,11.0,2,Semi-Furnished,No,Yes,264.4,Premium
+Hyderabad,Apartment,1360,3,2,26,1,13.8,2,Semi-Furnished,Yes,No,121.7,Mid-range
+Pune,Apartment,1020,2,2,5,4,1.7,1,Semi-Furnished,Yes,No,110.9,Mid-range
+Hyderabad,Independent House,1660,3,3,10,0,24.4,1,Semi-Furnished,Yes,No,116.2,Mid-range
+Ahmedabad,Independent House,1850,4,5,14,0,8.1,1,Unfurnished,Yes,Yes,155.9,Mid-range
+Bengaluru,Apartment,1660,3,2,10,3,23.6,2,Semi-Furnished,Yes,Yes,162.9,Mid-range
+Hyderabad,Apartment,660,1,1,11,8,7.9,1,Unfurnished,Yes,Yes,75.5,Budget
+Bengaluru,Independent House,2150,4,4,9,1,6.8,1,Semi-Furnished,No,No,189.4,Premium
+Pune,Independent House,950,1,2,25,0,13.2,2,Unfurnished,No,Yes,76.2,Budget
+Mumbai,Villa,2920,6,5,11,0,32.0,3,Unfurnished,No,Yes,306.4,Premium
+Mumbai,Apartment,1620,3,4,26,1,19.9,1,Unfurnished,No,Yes,189.9,Premium
+Bengaluru,Independent House,2020,5,5,4,1,14.1,1,Furnished,No,No,170.1,Mid-range
+Ahmedabad,Apartment,1160,2,2,11,4,13.1,1,Unfurnished,Yes,No,119.3,Mid-range
+Hyderabad,Villa,2490,5,5,6,0,10.6,2,Unfurnished,No,Yes,252.8,Premium
+Ahmedabad,Apartment,1110,2,1,10,11,22.9,1,Unfurnished,Yes,No,64.0,Budget
+Ahmedabad,Independent House,1690,3,3,2,1,16.2,1,Semi-Furnished,Yes,No,127.6,Mid-range
+Bengaluru,Apartment,840,1,1,2,5,3.8,1,Semi-Furnished,No,No,98.2,Budget
+Bengaluru,Apartment,1000,2,1,5,3,5.2,2,Furnished,Yes,Yes,142.2,Mid-range
+Mumbai,Independent House,1890,4,3,14,1,14.4,1,Semi-Furnished,Yes,No,192.7,Premium
+Pune,Apartment,850,2,1,4,2,4.7,1,Semi-Furnished,Yes,No,76.9,Budget
+Pune,Villa,2360,5,5,7,1,10.9,3,Semi-Furnished,Yes,No,266.1,Premium
+Hyderabad,Apartment,650,2,2,20,0,17.0,2,Unfurnished,Yes,No,32.0,Budget
+Ahmedabad,Apartment,1230,3,3,9,1,13.3,0,Furnished,Yes,Yes,114.0,Mid-range
+Ahmedabad,Apartment,1280,3,3,15,6,4.2,0,Furnished,No,No,90.1,Budget
+Hyderabad,Apartment,1180,2,2,7,10,5.4,2,Unfurnished,Yes,No,99.3,Budget
+Pune,Apartment,1420,4,5,3,10,13.5,1,Semi-Furnished,No,Yes,180.3,Premium
+Bengaluru,Apartment,1130,2,3,7,5,30.0,0,Unfurnished,Yes,Yes,84.0,Budget
+Pune,Apartment,1230,2,3,17,9,9.5,1,Semi-Furnished,No,No,78.2,Budget
+Bengaluru,Independent House,1940,3,2,7,0,17.3,1,Semi-Furnished,Yes,Yes,179.0,Premium
+Bengaluru,Independent House,1760,4,5,5,0,13.4,0,Furnished,Yes,No,180.0,Premium
+Pune,Independent House,1560,3,3,16,1,6.6,2,Unfurnished,Yes,No,145.5,Mid-range
+Bengaluru,Apartment,1830,3,3,26,1,17.5,1,Semi-Furnished,No,No,129.4,Mid-range
+Bengaluru,Apartment,950,2,2,8,1,3.1,0,Semi-Furnished,Yes,Yes,127.7,Mid-range
+Pune,Apartment,880,2,2,4,4,16.7,1,Unfurnished,Yes,No,75.2,Budget
+Pune,Independent House,2000,5,5,3,0,13.9,0,Semi-Furnished,No,No,164.3,Mid-range
+Bengaluru,Independent House,1910,3,4,17,1,7.0,1,Semi-Furnished,Yes,No,196.4,Premium
+Ahmedabad,Apartment,640,1,1,1,3,4.9,1,Semi-Furnished,Yes,Yes,71.0,Budget
+Ahmedabad,Independent House,2310,4,3,13,0,7.5,0,Furnished,Yes,Yes,177.6,Premium
+Ahmedabad,Apartment,1070,1,1,9,4,6.3,1,Unfurnished,Yes,Yes,105.0,Mid-range
+Bengaluru,Apartment,730,2,3,17,3,8.6,1,Unfurnished,Yes,Yes,101.2,Mid-range
+Bengaluru,Apartment,1490,3,3,5,2,8.0,1,Unfurnished,Yes,No,163.0,Mid-range
+Bengaluru,Apartment,1310,3,3,26,7,7.0,2,Unfurnished,Yes,Yes,157.7,Mid-range
+Bengaluru,Independent House,1230,3,3,11,0,3.1,1,Semi-Furnished,No,Yes,180.5,Premium
+Hyderabad,Villa,3780,6,5,15,1,4.5,2,Furnished,No,No,331.8,Premium
+Hyderabad,Apartment,1320,2,2,13,7,19.1,0,Semi-Furnished,No,Yes,97.3,Budget
+Ahmedabad,Apartment,1100,2,1,11,11,7.2,1,Semi-Furnished,Yes,Yes,90.1,Budget
+Ahmedabad,Independent House,2520,5,4,12,0,8.7,0,Semi-Furnished,No,No,172.7,Mid-range
+Bengaluru,Villa,2890,5,5,0,0,7.7,3,Unfurnished,Yes,No,256.7,Premium
+Hyderabad,Apartment,1090,2,2,13,2,23.2,0,Furnished,Yes,No,95.7,Budget
+Hyderabad,Apartment,880,2,1,4,13,6.2,1,Semi-Furnished,Yes,No,102.7,Mid-range
+Bengaluru,Apartment,1290,3,3,8,3,5.9,1,Semi-Furnished,Yes,Yes,166.9,Mid-range
+Hyderabad,Apartment,1260,2,2,11,7,14.0,1,Furnished,Yes,No,110.7,Mid-range
+Hyderabad,Villa,2810,5,5,17,2,11.5,2,Semi-Furnished,Yes,No,269.4,Premium
+Hyderabad,Apartment,840,2,2,4,0,14.3,0,Unfurnished,Yes,No,52.4,Budget
+Pune,Independent House,1860,4,4,6,1,13.7,2,Semi-Furnished,No,No,147.3,Mid-range
+Ahmedabad,Apartment,1080,2,1,6,4,17.7,2,Semi-Furnished,Yes,No,29.1,Budget
+Pune,Apartment,660,1,1,9,9,4.1,0,Semi-Furnished,Yes,No,68.9,Budget
+Ahmedabad,Independent House,1140,2,2,7,0,13.2,0,Furnished,No,No,77.4,Budget
+Pune,Apartment,1290,3,3,12,6,5.9,1,Semi-Furnished,Yes,Yes,118.1,Mid-range
+Mumbai,Apartment,400,1,2,1,8,2.5,2,Semi-Furnished,No,No,131.7,Mid-range
+Pune,Villa,2910,5,5,7,1,13.7,3,Furnished,No,Yes,273.6,Premium
+Ahmedabad,Independent House,1580,3,3,23,1,13.2,0,Semi-Furnished,No,No,76.2,Budget
+Pune,Apartment,1530,3,3,7,2,10.1,1,Semi-Furnished,Yes,No,174.1,Mid-range
+Pune,Apartment,940,2,1,11,9,17.9,1,Unfurnished,No,No,58.8,Budget
+Bengaluru,Apartment,1320,2,2,15,7,6.0,1,Semi-Furnished,No,Yes,112.1,Mid-range
+Hyderabad,Apartment,970,2,1,11,8,15.1,1,Semi-Furnished,Yes,No,71.8,Budget
+Bengaluru,Apartment,1140,3,2,27,4,9.2,0,Unfurnished,Yes,No,92.4,Budget
+Bengaluru,Apartment,1340,3,3,9,7,9.6,0,Semi-Furnished,No,Yes,134.2,Mid-range
+Pune,Villa,2550,5,4,12,0,2.7,3,Unfurnished,Yes,Yes,283.3,Premium
+Bengaluru,Villa,3350,6,5,10,2,18.0,3,Unfurnished,No,No,288.5,Premium
+Ahmedabad,Independent House,1350,2,1,20,1,12.9,1,Semi-Furnished,Yes,Yes,133.7,Mid-range
+Ahmedabad,Villa,2960,6,5,6,0,14.7,3,Unfurnished,Yes,No,244.1,Premium
+Ahmedabad,Independent House,2220,5,5,29,0,5.4,2,Semi-Furnished,No,No,174.1,Mid-range
+Bengaluru,Independent House,2100,4,4,5,0,12.0,0,Semi-Furnished,Yes,Yes,227.3,Premium
+Hyderabad,Independent House,2660,5,5,24,1,9.2,0,Unfurnished,Yes,No,224.2,Premium
+Ahmedabad,Apartment,850,1,1,3,7,13.3,1,Unfurnished,Yes,Yes,88.6,Budget
+Hyderabad,Apartment,640,1,1,13,3,11.7,1,Semi-Furnished,Yes,Yes,70.7,Budget
+Ahmedabad,Apartment,770,1,1,8,6,25.9,2,Unfurnished,Yes,No,33.9,Budget
+Bengaluru,Apartment,1320,3,2,15,3,21.3,1,Semi-Furnished,No,Yes,70.9,Budget
+Hyderabad,Apartment,1260,3,2,11,5,8.5,2,Semi-Furnished,No,No,107.7,Mid-range
+Pune,Apartment,1130,3,3,15,3,13.7,1,Semi-Furnished,Yes,No,117.9,Mid-range
+Pune,Apartment,730,2,1,3,8,8.1,2,Semi-Furnished,Yes,Yes,115.7,Mid-range
+Hyderabad,Apartment,1350,3,3,2,7,17.6,0,Furnished,Yes,No,124.1,Mid-range
+Pune,Apartment,700,1,1,3,3,9.4,0,Unfurnished,Yes,No,92.2,Budget
+Ahmedabad,Independent House,2320,4,4,3,1,7.4,1,Furnished,Yes,Yes,200.6,Premium
+Ahmedabad,Independent House,3090,6,5,3,2,11.9,2,Furnished,Yes,No,235.0,Premium
+Mumbai,Apartment,1220,2,2,5,2,20.3,1,Semi-Furnished,No,No,129.0,Mid-range
+Mumbai,Apartment,1290,2,2,5,9,18.5,1,Unfurnished,No,No,120.5,Mid-range
+Bengaluru,Apartment,940,2,3,8,2,7.7,1,Unfurnished,No,No,112.2,Mid-range
+Pune,Independent House,990,2,2,4,2,24.6,0,Furnished,No,No,94.6,Budget
+Mumbai,Independent House,1530,3,3,4,1,5.6,1,Unfurnished,No,Yes,216.4,Premium
+Bengaluru,Apartment,740,1,1,7,10,6.8,1,Furnished,No,Yes,99.8,Budget
+Bengaluru,Independent House,1150,3,3,17,0,17.2,0,Semi-Furnished,No,No,112.9,Mid-range
+Hyderabad,Apartment,1670,3,3,6,0,2.5,1,Semi-Furnished,No,No,105.8,Mid-range
+Pune,Apartment,1190,3,3,8,2,10.4,1,Semi-Furnished,No,No,110.0,Mid-range
+Ahmedabad,Villa,3010,6,5,9,2,8.5,2,Unfurnished,No,Yes,259.8,Premium
+Mumbai,Apartment,1000,2,2,4,4,25.5,2,Semi-Furnished,Yes,No,116.1,Mid-range
+Hyderabad,Apartment,1040,2,2,6,4,5.0,2,Furnished,Yes,Yes,131.9,Mid-range
+Ahmedabad,Apartment,1420,3,4,5,1,5.4,1,Unfurnished,Yes,No,110.5,Mid-range
+Pune,Apartment,1090,2,2,15,18,27.5,2,Furnished,Yes,No,118.4,Mid-range
+Hyderabad,Villa,3090,6,5,15,1,8.6,3,Furnished,No,Yes,279.2,Premium
+Ahmedabad,Villa,2690,5,5,4,2,19.9,3,Unfurnished,Yes,No,235.5,Premium
+Mumbai,Apartment,990,2,2,8,7,7.7,1,Semi-Furnished,Yes,No,131.5,Mid-range
+Bengaluru,Apartment,640,1,1,12,1,6.6,1,Unfurnished,Yes,No,67.5,Budget
+Bengaluru,Independent House,910,1,1,10,2,20.4,1,Semi-Furnished,No,No,94.5,Budget
+Pune,Apartment,1010,2,2,11,9,31.5,1,Furnished,Yes,No,70.7,Budget
+Hyderabad,Independent House,1830,4,5,4,2,21.4,1,Furnished,No,No,170.8,Mid-range
+Hyderabad,Independent House,1220,2,2,24,0,7.4,1,Furnished,No,No,119.4,Mid-range
+Bengaluru,Apartment,1090,2,2,5,1,10.1,1,Unfurnished,Yes,No,102.9,Mid-range
+Ahmedabad,Independent House,1820,3,3,5,2,5.5,0,Semi-Furnished,No,Yes,166.2,Mid-range
+Pune,Apartment,400,1,1,2,3,6.2,1,Unfurnished,Yes,Yes,65.1,Budget
+Ahmedabad,Apartment,800,2,2,7,3,6.0,1,Furnished,Yes,No,78.4,Budget
+Hyderabad,Apartment,1230,2,3,18,2,7.8,0,Unfurnished,Yes,Yes,116.1,Mid-range
+Pune,Apartment,1230,2,3,10,1,11.1,2,Unfurnished,Yes,No,110.3,Mid-range
+Ahmedabad,Independent House,1280,3,4,8,1,10.3,2,Unfurnished,Yes,No,132.8,Mid-range
+Ahmedabad,Independent House,1870,3,3,14,2,15.7,1,Unfurnished,Yes,No,133.7,Mid-range
+Hyderabad,Villa,3360,6,5,17,2,11.5,2,Unfurnished,Yes,No,291.5,Premium
+Ahmedabad,Villa,3230,6,5,15,0,14.9,2,Unfurnished,Yes,No,246.1,Premium
+Mumbai,Apartment,1070,2,3,1,5,16.3,1,Furnished,No,Yes,147.2,Mid-range
+Hyderabad,Apartment,950,1,1,14,2,7.5,2,Semi-Furnished,No,No,54.7,Budget
+Pune,Independent House,1520,3,3,11,0,9.3,2,Unfurnished,No,No,106.6,Mid-range
+Hyderabad,Villa,3060,6,5,4,2,40.0,2,Semi-Furnished,No,Yes,282.2,Premium
+Ahmedabad,Apartment,1160,3,3,11,13,7.1,2,Semi-Furnished,Yes,Yes,78.5,Budget
+Mumbai,Apartment,1310,2,2,18,3,15.4,0,Semi-Furnished,Yes,No,160.8,Mid-range
+Hyderabad,Apartment,1140,3,4,5,7,4.3,1,Unfurnished,Yes,No,112.8,Mid-range
+Bengaluru,Apartment,1370,2,3,15,10,16.6,2,Semi-Furnished,Yes,Yes,160.6,Mid-range
+Ahmedabad,Independent House,1840,4,4,10,0,6.4,1,Semi-Furnished,No,No,111.2,Mid-range
+Hyderabad,Apartment,1360,2,2,0,3,10.6,1,Unfurnished,Yes,Yes,124.4,Mid-range
+Hyderabad,Independent House,2190,5,5,8,1,3.8,1,Semi-Furnished,Yes,Yes,249.5,Premium
+Mumbai,Independent House,1440,2,2,10,0,9.9,0,Semi-Furnished,Yes,No,190.3,Premium
+Hyderabad,Independent House,990,3,4,6,0,10.1,0,Semi-Furnished,Yes,Yes,133.2,Mid-range
+Hyderabad,Apartment,1610,3,3,11,1,9.1,2,Semi-Furnished,No,No,99.1,Budget
+Pune,Apartment,1180,2,3,7,2,13.4,0,Semi-Furnished,No,Yes,80.6,Budget
+Pune,Independent House,1030,2,2,33,0,19.4,2,Semi-Furnished,Yes,No,106.2,Mid-range
+Hyderabad,Independent House,1480,3,4,6,0,5.4,1,Unfurnished,No,No,141.7,Mid-range
+Pune,Apartment,1350,3,3,4,4,9.2,0,Unfurnished,Yes,Yes,126.3,Mid-range
+Ahmedabad,Independent House,1670,3,3,15,0,4.0,2,Semi-Furnished,Yes,No,147.6,Mid-range
+Bengaluru,Apartment,930,2,2,7,2,2.9,0,Unfurnished,Yes,No,84.1,Budget
+Mumbai,Independent House,2430,5,5,8,1,11.4,1,Semi-Furnished,Yes,Yes,281.8,Premium
+Ahmedabad,Apartment,750,2,2,7,3,5.1,0,Unfurnished,Yes,No,52.6,Budget
+Hyderabad,Apartment,840,1,1,14,15,10.3,2,Semi-Furnished,Yes,Yes,101.0,Mid-range
+Ahmedabad,Apartment,1170,2,1,3,9,11.7,1,Semi-Furnished,Yes,Yes,85.4,Budget
+Bengaluru,Apartment,1230,2,2,15,3,3.2,1,Semi-Furnished,Yes,No,98.3,Budget
+Pune,Apartment,1260,3,4,12,3,12.7,0,Semi-Furnished,Yes,Yes,115.6,Mid-range
+Bengaluru,Apartment,1400,3,3,26,17,18.9,1,Semi-Furnished,Yes,No,129.7,Mid-range
+Bengaluru,Apartment,1170,3,3,9,16,14.5,1,Furnished,Yes,No,142.6,Mid-range
+Bengaluru,Independent House,2020,4,5,3,2,5.4,1,Semi-Furnished,No,No,207.6,Premium
+Ahmedabad,Apartment,1010,2,2,10,5,9.9,2,Semi-Furnished,Yes,Yes,107.9,Mid-range
+Mumbai,Independent House,1830,3,4,10,1,10.6,1,Unfurnished,No,Yes,211.7,Premium
+Pune,Independent House,1850,3,3,19,1,9.3,1,Semi-Furnished,Yes,No,155.7,Mid-range
+Ahmedabad,Apartment,1170,2,2,3,1,4.2,0,Semi-Furnished,Yes,Yes,94.6,Budget
+Hyderabad,Apartment,1350,2,3,2,11,6.0,2,Semi-Furnished,No,No,147.6,Mid-range
+Pune,Independent House,2050,4,4,10,0,8.8,0,Semi-Furnished,Yes,No,183.0,Premium
+Bengaluru,Independent House,1820,4,3,27,0,11.6,1,Furnished,Yes,No,162.2,Mid-range
+Bengaluru,Apartment,830,2,2,13,1,7.1,0,Furnished,Yes,No,78.7,Budget
+Pune,Independent House,1830,4,3,14,1,2.7,0,Semi-Furnished,Yes,Yes,196.6,Premium
+Mumbai,Apartment,1090,2,2,2,6,7.4,0,Furnished,Yes,Yes,162.8,Mid-range
+Pune,Apartment,1160,2,1,9,5,25.9,2,Furnished,No,No,80.5,Budget
+Hyderabad,Independent House,2790,5,5,19,2,12.8,0,Unfurnished,No,No,241.6,Premium
+Pune,Apartment,930,2,2,11,1,11.4,2,Semi-Furnished,Yes,No,103.8,Mid-range
+Mumbai,Independent House,1990,4,3,2,2,6.0,1,Unfurnished,Yes,Yes,271.1,Premium
+Ahmedabad,Apartment,1450,3,2,8,4,7.6,0,Unfurnished,Yes,No,85.9,Budget
+Ahmedabad,Independent House,1840,4,4,13,0,2.6,1,Unfurnished,No,Yes,175.1,Premium
+Pune,Apartment,1870,3,2,8,10,5.7,1,Semi-Furnished,No,No,141.3,Mid-range
+Mumbai,Apartment,980,2,3,4,8,12.4,1,Unfurnished,Yes,Yes,165.7,Mid-range
+Mumbai,Apartment,1210,2,3,15,6,11.4,1,Unfurnished,Yes,No,183.9,Premium
+Bengaluru,Apartment,840,1,1,6,5,6.6,2,Unfurnished,Yes,No,94.3,Budget
+Mumbai,Independent House,1640,3,2,11,0,9.3,2,Semi-Furnished,Yes,No,202.3,Premium
+Mumbai,Apartment,1180,3,4,8,3,10.3,1,Furnished,Yes,No,163.3,Mid-range
+Hyderabad,Apartment,1380,3,3,6,5,6.9,2,Furnished,Yes,Yes,173.7,Mid-range
+Pune,Apartment,1210,3,3,29,4,13.3,2,Semi-Furnished,No,No,78.2,Budget
+Bengaluru,Apartment,1520,4,3,5,22,11.3,0,Unfurnished,No,No,157.0,Mid-range
+Bengaluru,Independent House,1760,3,3,9,1,7.8,1,Furnished,No,No,149.1,Mid-range
+Pune,Apartment,990,3,4,8,0,4.3,2,Unfurnished,Yes,No,124.0,Mid-range
+Ahmedabad,Villa,4000,6,5,10,0,7.4,2,Furnished,No,No,298.4,Premium
+Bengaluru,Apartment,1230,2,1,27,4,7.1,1,Semi-Furnished,No,Yes,119.0,Mid-range
+Pune,Independent House,1480,3,3,13,2,6.6,2,Semi-Furnished,No,No,141.3,Mid-range
+Mumbai,Apartment,870,2,2,6,6,3.3,1,Unfurnished,Yes,No,136.1,Mid-range
+Pune,Apartment,790,2,2,22,6,21.9,2,Unfurnished,Yes,No,49.1,Budget
+Ahmedabad,Independent House,2220,4,4,14,1,21.3,2,Semi-Furnished,Yes,No,144.7,Mid-range
+Bengaluru,Villa,2600,6,5,6,2,9.1,2,Semi-Furnished,No,No,282.8,Premium
+Ahmedabad,Independent House,1860,4,3,20,0,11.5,1,Furnished,Yes,No,127.2,Mid-range
+Ahmedabad,Apartment,1080,2,1,2,3,13.1,1,Semi-Furnished,Yes,No,70.8,Budget
+Hyderabad,Apartment,1340,2,1,3,3,9.2,1,Semi-Furnished,Yes,No,120.4,Mid-range
+Mumbai,Independent House,1420,3,3,2,1,12.0,1,Unfurnished,Yes,Yes,230.4,Premium
+Ahmedabad,Apartment,750,1,2,1,3,14.2,1,Semi-Furnished,Yes,No,60.2,Budget
+Pune,Independent House,1900,3,3,19,1,11.0,1,Unfurnished,Yes,No,144.9,Mid-range
+Bengaluru,Apartment,1300,2,1,10,3,15.8,2,Semi-Furnished,No,No,111.3,Mid-range
+Mumbai,Apartment,1210,4,4,2,2,6.5,2,Semi-Furnished,Yes,No,155.8,Mid-range
+Hyderabad,Independent House,1440,3,4,8,2,9.9,1,Furnished,No,No,132.4,Mid-range
+Ahmedabad,Independent House,2100,3,2,16,2,40.0,1,Semi-Furnished,No,Yes,103.0,Mid-range
+Ahmedabad,Apartment,850,1,1,4,14,18.0,0,Unfurnished,Yes,No,33.0,Budget
+Pune,Apartment,930,2,2,6,3,11.2,0,Furnished,Yes,No,66.5,Budget
+Ahmedabad,Apartment,790,2,2,30,3,5.4,1,Semi-Furnished,Yes,No,66.3,Budget
+Bengaluru,Apartment,1530,3,3,7,8,10.2,0,Semi-Furnished,Yes,Yes,161.6,Mid-range
+Ahmedabad,Apartment,1310,3,3,2,10,17.3,2,Semi-Furnished,Yes,Yes,119.6,Mid-range
+Hyderabad,Apartment,1300,2,2,5,11,15.2,0,Furnished,Yes,No,103.3,Mid-range
+Bengaluru,Independent House,2360,5,5,2,1,2.8,1,Unfurnished,Yes,No,236.3,Premium
+Hyderabad,Independent House,3070,6,5,13,2,3.4,1,Semi-Furnished,Yes,No,265.9,Premium
+Ahmedabad,Apartment,540,1,1,4,3,3.5,0,Semi-Furnished,Yes,No,45.5,Budget
+Bengaluru,Apartment,860,1,1,4,5,13.2,1,Unfurnished,Yes,No,95.8,Budget
+Bengaluru,Apartment,900,1,1,31,4,3.5,1,Furnished,Yes,No,78.6,Budget
+Bengaluru,Apartment,820,2,3,3,3,5.2,2,Semi-Furnished,Yes,No,125.4,Mid-range
+Ahmedabad,Apartment,740,2,1,2,5,9.0,0,Unfurnished,Yes,No,72.9,Budget
+Ahmedabad,Apartment,1000,2,1,3,1,19.0,0,Unfurnished,Yes,Yes,83.9,Budget
+Mumbai,Independent House,1250,2,2,16,1,13.6,1,Furnished,No,No,185.4,Premium
+Pune,Apartment,1210,3,3,12,3,8.3,1,Semi-Furnished,Yes,Yes,130.0,Mid-range
+Pune,Apartment,1120,1,1,5,9,16.0,2,Unfurnished,Yes,No,86.8,Budget
+Hyderabad,Apartment,1260,3,2,5,2,30.4,0,Unfurnished,No,Yes,75.2,Budget
+Bengaluru,Independent House,2030,4,4,12,0,10.2,1,Unfurnished,Yes,Yes,170.7,Mid-range
+Mumbai,Apartment,1300,3,3,10,1,4.2,1,Unfurnished,Yes,Yes,159.1,Mid-range
+Pune,Apartment,980,2,2,7,1,5.3,1,Semi-Furnished,Yes,Yes,108.4,Mid-range
+Mumbai,Independent House,2750,5,5,12,0,5.3,1,Unfurnished,Yes,No,275.0,Premium
+Ahmedabad,Apartment,1180,2,2,3,2,6.1,2,Unfurnished,Yes,No,117.2,Mid-range
+Hyderabad,Apartment,490,1,2,4,1,8.0,1,Unfurnished,Yes,No,90.3,Budget
+Hyderabad,Villa,2250,5,5,13,2,11.8,3,Semi-Furnished,Yes,No,226.6,Premium
+Ahmedabad,Apartment,530,1,1,10,7,3.8,2,Semi-Furnished,Yes,No,69.3,Budget
+Ahmedabad,Apartment,1110,2,1,9,8,4.2,2,Semi-Furnished,Yes,No,81.0,Budget
+Pune,Apartment,1060,2,2,31,1,14.2,2,Semi-Furnished,Yes,No,86.6,Budget
+Mumbai,Apartment,950,2,1,14,4,7.1,0,Furnished,No,Yes,156.0,Mid-range
+Hyderabad,Independent House,2700,5,4,5,2,5.7,2,Semi-Furnished,No,No,250.0,Premium
+Mumbai,Apartment,1280,2,2,4,13,8.6,2,Furnished,Yes,Yes,186.0,Premium
+Bengaluru,Apartment,1340,2,1,11,4,21.0,2,Semi-Furnished,Yes,Yes,139.6,Mid-range
+Hyderabad,Apartment,790,1,2,19,4,15.4,1,Unfurnished,Yes,No,29.1,Budget
+Bengaluru,Apartment,770,2,2,1,1,14.7,1,Furnished,Yes,Yes,140.9,Mid-range
+Ahmedabad,Apartment,1110,2,2,10,2,25.3,1,Semi-Furnished,Yes,Yes,71.0,Budget
+Ahmedabad,Apartment,1160,2,2,6,1,12.1,1,Semi-Furnished,No,No,73.2,Budget
+Bengaluru,Independent House,960,2,2,10,0,26.7,2,Unfurnished,Yes,Yes,78.7,Budget
+Bengaluru,Apartment,1040,1,1,2,13,28.0,1,Semi-Furnished,Yes,No,82.4,Budget
+Pune,Apartment,1100,2,3,19,2,3.8,1,Furnished,Yes,No,133.8,Mid-range
+Hyderabad,Apartment,1030,2,3,22,4,3.2,2,Unfurnished,No,No,84.9,Budget
+Hyderabad,Apartment,830,1,1,14,2,5.1,2,Unfurnished,Yes,No,91.2,Budget
+Mumbai,Apartment,920,2,2,25,3,19.7,0,Unfurnished,No,Yes,106.7,Mid-range
+Hyderabad,Apartment,1040,3,3,6,5,8.7,2,Semi-Furnished,No,No,128.4,Mid-range
+Pune,Apartment,1130,2,3,10,17,8.0,0,Furnished,Yes,No,119.2,Mid-range
+Pune,Independent House,2070,4,4,14,1,16.3,2,Semi-Furnished,Yes,Yes,172.3,Mid-range
+Pune,Villa,3390,6,5,11,1,6.9,2,Furnished,No,No,298.0,Premium
+Bengaluru,Apartment,1000,2,2,7,9,11.2,0,Semi-Furnished,Yes,No,135.0,Mid-range
+Mumbai,Apartment,950,2,3,7,4,14.2,1,Semi-Furnished,Yes,No,153.8,Mid-range
+Hyderabad,Apartment,1240,3,2,21,3,5.4,1,Unfurnished,Yes,No,100.3,Mid-range
+Pune,Apartment,1300,3,3,8,2,4.6,1,Unfurnished,No,Yes,161.0,Mid-range
+Pune,Apartment,960,2,2,18,4,10.2,1,Semi-Furnished,No,No,93.8,Budget
+Bengaluru,Independent House,2160,4,4,8,0,11.0,0,Unfurnished,No,No,198.4,Premium
+Bengaluru,Independent House,2240,4,4,18,1,15.5,1,Unfurnished,No,No,184.4,Premium
+Ahmedabad,Independent House,2380,5,5,9,2,5.0,1,Furnished,No,No,209.6,Premium
+Ahmedabad,Apartment,1690,3,4,13,5,6.2,1,Semi-Furnished,Yes,Yes,152.7,Mid-range
+Hyderabad,Villa,2320,5,5,5,2,27.8,2,Unfurnished,No,No,171.1,Mid-range
+Ahmedabad,Apartment,1100,2,2,10,7,17.7,2,Semi-Furnished,Yes,No,82.5,Budget
+Bengaluru,Apartment,1100,2,3,5,18,9.2,2,Semi-Furnished,No,No,125.0,Mid-range
+Pune,Apartment,1070,3,2,6,14,19.5,0,Furnished,Yes,Yes,101.9,Mid-range
+Ahmedabad,Villa,2440,6,5,6,2,5.0,2,Semi-Furnished,No,No,227.6,Premium
+Mumbai,Apartment,610,2,3,7,1,8.5,0,Unfurnished,Yes,Yes,109.1,Mid-range
+Ahmedabad,Independent House,1840,4,3,16,1,11.0,0,Unfurnished,No,No,90.0,Budget
+Pune,Apartment,850,2,3,6,2,7.9,1,Unfurnished,No,No,102.8,Mid-range
+Ahmedabad,Villa,2850,5,5,9,1,8.1,2,Semi-Furnished,No,No,248.1,Premium
+Ahmedabad,Apartment,840,1,1,18,3,15.1,1,Semi-Furnished,Yes,Yes,13.3,Budget
+Ahmedabad,Apartment,740,2,2,13,8,17.9,1,Semi-Furnished,No,Yes,43.4,Budget
+Ahmedabad,Villa,2930,5,5,1,2,7.4,2,Semi-Furnished,No,No,267.7,Premium
+Ahmedabad,Apartment,1150,2,3,2,5,4.0,2,Unfurnished,Yes,No,97.7,Budget
+Ahmedabad,Apartment,1290,2,3,11,1,3.5,1,Unfurnished,Yes,Yes,128.6,Mid-range
+Hyderabad,Apartment,1820,4,5,6,2,2.4,1,Unfurnished,Yes,No,188.1,Premium
+Bengaluru,Apartment,1190,2,2,2,2,25.1,1,Semi-Furnished,Yes,Yes,94.8,Budget
+Pune,Apartment,1260,2,1,5,1,15.1,2,Semi-Furnished,No,No,89.8,Budget
+Pune,Apartment,740,2,3,11,3,13.2,2,Furnished,Yes,No,85.5,Budget
+Hyderabad,Apartment,680,1,1,6,1,6.8,1,Unfurnished,Yes,Yes,59.5,Budget
+Mumbai,Independent House,2510,5,4,9,1,6.8,2,Semi-Furnished,No,No,237.2,Premium
+Mumbai,Apartment,800,1,1,7,5,18.2,1,Unfurnished,Yes,No,97.3,Budget
+Ahmedabad,Apartment,760,2,3,5,13,3.2,2,Semi-Furnished,No,No,70.6,Budget
+Ahmedabad,Apartment,1090,3,3,10,2,7.6,2,Unfurnished,Yes,No,95.2,Budget
+Pune,Apartment,1070,2,1,2,5,19.8,2,Semi-Furnished,Yes,No,107.7,Mid-range
+Pune,Apartment,800,2,1,4,2,7.6,0,Unfurnished,Yes,Yes,94.1,Budget
+Hyderabad,Villa,2630,5,5,14,0,14.7,3,Unfurnished,Yes,No,258.5,Premium
+Pune,Villa,3480,6,5,2,0,9.4,2,Semi-Furnished,Yes,No,302.4,Premium
+Ahmedabad,Apartment,830,1,2,8,5,1.6,0,Semi-Furnished,Yes,Yes,92.5,Budget
+Pune,Apartment,640,1,1,6,7,9.2,0,Semi-Furnished,No,No,53.9,Budget
+Hyderabad,Apartment,1410,3,3,5,15,10.3,1,Unfurnished,Yes,No,122.1,Mid-range
+Ahmedabad,Apartment,1260,3,4,15,3,8.7,1,Furnished,Yes,Yes,152.6,Mid-range
+Bengaluru,Apartment,900,2,3,18,1,4.5,0,Unfurnished,No,No,49.7,Budget
+Ahmedabad,Independent House,1090,2,2,3,1,8.8,0,Semi-Furnished,No,Yes,69.9,Budget
+Mumbai,Apartment,850,1,2,7,1,2.5,1,Furnished,Yes,No,158.9,Mid-range
+Ahmedabad,Apartment,1080,2,2,1,11,7.6,1,Semi-Furnished,No,No,79.1,Budget
+Mumbai,Apartment,1480,3,4,15,18,15.4,1,Unfurnished,Yes,No,148.3,Mid-range
+Mumbai,Apartment,760,2,1,8,5,24.3,2,Semi-Furnished,No,No,88.3,Budget
+Mumbai,Apartment,1070,2,1,2,8,21.9,2,Unfurnished,Yes,Yes,130.7,Mid-range
+Bengaluru,Apartment,1320,2,3,4,10,4.9,0,Semi-Furnished,Yes,No,156.2,Mid-range
+Bengaluru,Independent House,730,2,2,3,0,3.6,1,Semi-Furnished,Yes,No,147.7,Mid-range
+Bengaluru,Apartment,1440,3,2,4,18,11.0,0,Semi-Furnished,No,Yes,171.2,Mid-range
+Bengaluru,Apartment,710,2,3,1,0,9.9,1,Furnished,No,No,79.7,Budget
+Ahmedabad,Apartment,1210,2,1,21,3,14.0,1,Unfurnished,Yes,No,34.4,Budget
+Hyderabad,Independent House,1910,4,4,3,1,6.4,1,Unfurnished,Yes,No,159.5,Mid-range
+Hyderabad,Apartment,1460,2,1,8,2,10.1,1,Semi-Furnished,Yes,No,136.4,Mid-range
+Mumbai,Independent House,2050,4,3,11,0,9.8,2,Semi-Furnished,Yes,No,239.0,Premium
+Hyderabad,Villa,1490,3,4,18,0,7.7,2,Semi-Furnished,Yes,No,182.7,Premium
+Pune,Apartment,840,1,2,9,6,3.1,2,Semi-Furnished,Yes,No,100.2,Mid-range
+Hyderabad,Independent House,1860,4,3,7,0,15.2,2,Semi-Furnished,No,No,161.0,Mid-range
+Pune,Apartment,1040,3,2,9,5,11.0,1,Furnished,No,No,78.5,Budget
+Ahmedabad,Villa,3060,6,5,3,0,15.9,3,Semi-Furnished,No,No,263.4,Premium
+Hyderabad,Apartment,1360,3,2,3,3,18.2,1,Unfurnished,Yes,No,104.7,Mid-range
+Pune,Villa,3130,5,5,7,1,9.2,3,Unfurnished,No,Yes,263.2,Premium
+Pune,Apartment,1030,2,3,1,10,15.3,1,Semi-Furnished,No,Yes,116.5,Mid-range
+Pune,Apartment,490,1,2,5,9,24.6,1,Unfurnished,No,No,28.4,Budget
+Pune,Apartment,950,1,1,6,4,29.4,1,Unfurnished,Yes,Yes,68.3,Budget
+Pune,Independent House,1990,4,3,28,1,11.9,1,Unfurnished,No,No,137.1,Mid-range
+Pune,Apartment,740,1,1,19,4,12.4,2,Semi-Furnished,No,No,69.5,Budget
+Bengaluru,Apartment,1310,2,1,11,1,11.7,1,Furnished,Yes,No,126.5,Mid-range
+Pune,Independent House,2210,4,4,15,0,13.7,1,Semi-Furnished,No,No,156.2,Mid-range
+Mumbai,Independent House,1860,3,3,3,1,17.8,1,Unfurnished,No,No,201.0,Premium
+Mumbai,Apartment,400,1,1,9,4,11.6,0,Semi-Furnished,Yes,No,104.4,Mid-range
+Hyderabad,Apartment,680,2,1,14,6,28.4,1,Semi-Furnished,Yes,No,56.6,Budget
+Pune,Apartment,1720,2,3,3,1,26.0,2,Furnished,Yes,No,149.5,Mid-range
+Hyderabad,Independent House,1550,3,3,2,2,10.3,2,Semi-Furnished,No,Yes,155.6,Mid-range
+Mumbai,Apartment,450,1,1,10,4,10.3,0,Semi-Furnished,Yes,Yes,125.1,Mid-range
+Bengaluru,Independent House,2360,5,5,2,1,7.3,1,Furnished,Yes,No,213.8,Premium
+Bengaluru,Apartment,1100,2,1,12,7,14.2,0,Semi-Furnished,No,Yes,98.5,Budget
+Hyderabad,Apartment,1460,3,3,17,10,8.2,1,Unfurnished,Yes,No,117.4,Mid-range
+Hyderabad,Apartment,1190,3,3,4,5,7.1,1,Semi-Furnished,Yes,No,150.3,Mid-range
+Pune,Apartment,1250,2,1,4,4,14.0,2,Semi-Furnished,No,No,92.6,Budget
+Bengaluru,Independent House,1960,4,4,17,2,4.7,0,Semi-Furnished,No,No,191.7,Premium
+Ahmedabad,Apartment,1330,2,2,9,1,17.9,2,Furnished,No,Yes,66.6,Budget
+Bengaluru,Apartment,1850,4,3,15,5,14.3,1,Unfurnished,No,No,135.4,Mid-range
+Mumbai,Villa,3330,6,5,7,1,25.2,3,Semi-Furnished,Yes,No,317.5,Premium
+Ahmedabad,Villa,1930,3,2,7,1,12.0,2,Unfurnished,No,Yes,213.1,Premium
+Hyderabad,Independent House,2000,4,4,8,0,15.7,1,Unfurnished,Yes,Yes,172.1,Mid-range
+Ahmedabad,Apartment,1480,3,3,24,3,1.9,1,Semi-Furnished,Yes,No,107.4,Mid-range
+Bengaluru,Apartment,1500,3,2,15,5,16.9,2,Semi-Furnished,Yes,Yes,144.7,Mid-range
+Ahmedabad,Independent House,1610,3,2,5,0,20.8,1,Semi-Furnished,No,No,79.9,Budget
+Mumbai,Apartment,1480,3,4,9,23,11.2,2,Unfurnished,No,No,172.6,Mid-range
+Ahmedabad,Apartment,1410,3,3,6,3,7.3,1,Unfurnished,Yes,Yes,124.7,Mid-range
+Mumbai,Independent House,2960,6,5,5,0,12.2,2,Semi-Furnished,Yes,Yes,313.1,Premium
+Bengaluru,Apartment,850,2,2,12,9,17.9,1,Semi-Furnished,Yes,Yes,64.9,Budget
+Hyderabad,Apartment,930,2,1,10,9,19.4,1,Semi-Furnished,Yes,No,67.2,Budget
+Bengaluru,Villa,2630,5,5,4,1,3.1,3,Semi-Furnished,No,No,297.6,Premium
+Bengaluru,Apartment,940,2,1,8,7,40.0,2,Furnished,Yes,Yes,99.6,Budget
+Mumbai,Apartment,810,2,2,5,6,7.2,1,Semi-Furnished,Yes,No,164.7,Mid-range
+Pune,Apartment,400,1,1,11,7,15.8,1,Semi-Furnished,Yes,No,28.6,Budget
+Hyderabad,Apartment,960,2,2,5,5,22.3,1,Semi-Furnished,No,No,96.3,Budget
+Ahmedabad,Apartment,1220,4,3,7,9,9.7,1,Semi-Furnished,Yes,Yes,115.9,Mid-range
+Hyderabad,Independent House,1580,3,4,6,1,19.8,2,Furnished,Yes,Yes,201.3,Premium
+Ahmedabad,Independent House,2670,5,4,2,1,3.1,1,Semi-Furnished,Yes,No,215.1,Premium
+Hyderabad,Apartment,1100,2,2,23,5,20.3,2,Semi-Furnished,Yes,No,47.1,Budget
+Hyderabad,Apartment,1530,2,3,8,6,18.8,1,Semi-Furnished,Yes,No,134.7,Mid-range
+Hyderabad,Independent House,1920,3,3,24,1,13.1,2,Semi-Furnished,No,Yes,153.2,Mid-range
+Hyderabad,Apartment,1370,2,2,9,5,18.0,2,Furnished,Yes,Yes,124.6,Mid-range
+Bengaluru,Apartment,1190,3,4,13,16,26.4,2,Furnished,Yes,No,104.2,Mid-range
+Bengaluru,Apartment,1550,3,2,5,4,22.7,0,Unfurnished,Yes,Yes,157.7,Mid-range
+Hyderabad,Independent House,1830,4,5,5,2,10.1,2,Unfurnished,No,No,166.8,Mid-range
+Hyderabad,Apartment,1260,3,3,8,12,12.1,1,Semi-Furnished,Yes,No,148.6,Mid-range
+Mumbai,Independent House,1960,4,4,24,1,9.0,2,Semi-Furnished,Yes,Yes,227.8,Premium
+Ahmedabad,Apartment,1000,2,2,4,5,8.3,1,Furnished,No,No,65.8,Budget
+Ahmedabad,Apartment,1230,2,2,1,6,16.9,1,Unfurnished,Yes,Yes,114.5,Mid-range
+Ahmedabad,Apartment,1840,4,5,17,6,9.0,1,Furnished,Yes,No,145.2,Mid-range
+Bengaluru,Apartment,1010,2,2,14,7,16.9,1,Semi-Furnished,No,Yes,100.6,Mid-range
+Pune,Apartment,1240,2,1,6,8,9.7,1,Unfurnished,Yes,No,76.4,Budget
+Bengaluru,Apartment,1520,3,3,30,3,10.6,0,Unfurnished,Yes,No,107.6,Mid-range
+Bengaluru,Apartment,1480,3,3,31,1,5.9,2,Semi-Furnished,Yes,Yes,153.1,Mid-range
+Pune,Apartment,1100,2,2,1,2,16.6,1,Unfurnished,No,No,59.2,Budget
+Mumbai,Apartment,400,1,2,5,11,2.9,2,Semi-Furnished,Yes,No,123.0,Mid-range
+Bengaluru,Apartment,1270,3,3,8,4,20.7,1,Semi-Furnished,Yes,No,113.8,Mid-range
+Pune,Villa,1580,3,2,11,2,35.1,2,Semi-Furnished,No,Yes,145.4,Mid-range
+Pune,Apartment,1590,3,3,10,8,10.9,1,Unfurnished,Yes,Yes,163.7,Mid-range
+Pune,Independent House,1880,3,2,8,0,10.6,0,Furnished,Yes,No,155.9,Mid-range
+Ahmedabad,Villa,3350,6,5,3,2,3.6,2,Semi-Furnished,No,No,269.2,Premium
+Ahmedabad,Apartment,800,2,2,12,8,7.4,1,Semi-Furnished,Yes,No,114.5,Mid-range
+Mumbai,Independent House,1100,2,3,13,2,18.1,2,Semi-Furnished,No,No,148.2,Mid-range
+Pune,Independent House,1920,3,4,16,2,19.7,2,Semi-Furnished,No,No,146.5,Mid-range
+Pune,Apartment,1090,2,2,3,3,11.8,1,Furnished,Yes,Yes,114.6,Mid-range
+Bengaluru,Apartment,940,2,2,7,1,17.4,1,Semi-Furnished,Yes,No,93.8,Budget
+Hyderabad,Apartment,1130,2,2,6,3,6.0,0,Semi-Furnished,No,No,98.8,Budget
+Mumbai,Apartment,2010,4,4,3,5,13.5,2,Unfurnished,Yes,No,231.9,Premium
+Bengaluru,Apartment,1380,3,3,7,4,24.0,2,Unfurnished,No,No,120.0,Mid-range
+Hyderabad,Villa,3380,6,5,3,1,15.1,2,Semi-Furnished,No,No,307.4,Premium
+Pune,Villa,3260,6,5,2,0,26.2,2,Unfurnished,Yes,No,285.9,Premium
+Mumbai,Apartment,1590,3,4,14,7,26.7,1,Semi-Furnished,No,No,160.5,Mid-range
+Bengaluru,Independent House,1710,4,3,6,0,14.0,2,Furnished,No,Yes,196.3,Premium
+Mumbai,Apartment,420,2,2,5,10,1.2,1,Semi-Furnished,Yes,No,152.8,Mid-range
+Ahmedabad,Villa,2700,6,5,19,2,19.4,2,Unfurnished,Yes,No,197.6,Premium
+Mumbai,Apartment,1370,2,2,13,11,4.4,1,Semi-Furnished,Yes,No,212.9,Premium
+Hyderabad,Villa,2270,4,4,1,0,1.6,2,Unfurnished,No,No,223.8,Premium
+Ahmedabad,Independent House,1720,3,3,11,0,2.7,1,Semi-Furnished,No,Yes,142.6,Mid-range
+Hyderabad,Apartment,870,2,2,11,2,20.2,1,Semi-Furnished,No,No,45.5,Budget
+Bengaluru,Apartment,1600,3,3,7,7,14.1,0,Semi-Furnished,Yes,No,123.1,Mid-range
+Ahmedabad,Independent House,2140,4,4,6,2,12.0,1,Semi-Furnished,No,Yes,189.4,Premium
+Hyderabad,Apartment,1320,3,4,2,3,14.9,0,Semi-Furnished,No,No,153.6,Mid-range
+Bengaluru,Apartment,1310,3,3,30,3,2.8,1,Unfurnished,Yes,No,110.4,Mid-range
+Pune,Villa,2780,6,5,7,0,9.0,2,Unfurnished,No,Yes,270.9,Premium
+Hyderabad,Apartment,1170,2,3,11,3,6.7,1,Semi-Furnished,Yes,No,117.8,Mid-range
+Hyderabad,Apartment,710,1,1,7,2,11.4,1,Furnished,No,Yes,100.2,Mid-range
+Pune,Apartment,400,1,1,5,1,11.6,1,Unfurnished,Yes,No,85.5,Budget
+Mumbai,Apartment,1150,2,3,15,11,14.5,0,Unfurnished,No,No,156.4,Mid-range
+Bengaluru,Villa,2980,5,5,9,1,15.9,3,Unfurnished,No,No,266.6,Premium
+Ahmedabad,Apartment,1500,2,2,7,6,2.9,1,Semi-Furnished,Yes,Yes,133.3,Mid-range
+Mumbai,Apartment,1620,3,3,11,7,9.1,1,Unfurnished,No,No,182.7,Premium
+Mumbai,Apartment,1620,3,2,8,7,10.4,1,Semi-Furnished,Yes,No,181.7,Premium
+Pune,Villa,2250,3,2,25,0,4.3,2,Unfurnished,Yes,No,176.8,Premium
+Bengaluru,Apartment,980,2,1,14,7,4.0,1,Semi-Furnished,Yes,No,94.4,Budget
+Ahmedabad,Independent House,2020,3,3,12,2,2.7,2,Unfurnished,Yes,Yes,191.0,Premium
+Mumbai,Independent House,2940,6,5,2,2,3.7,2,Semi-Furnished,Yes,No,334.5,Premium
+Bengaluru,Independent House,2470,4,3,12,0,17.4,2,Unfurnished,No,Yes,200.6,Premium
+Bengaluru,Villa,3420,6,5,12,0,3.2,3,Semi-Furnished,Yes,No,329.5,Premium
+Ahmedabad,Independent House,1630,3,3,3,0,3.6,1,Furnished,Yes,No,175.5,Premium
+Mumbai,Villa,2310,5,4,2,1,11.1,2,Unfurnished,Yes,No,253.7,Premium
+Ahmedabad,Apartment,1360,3,4,14,14,13.5,1,Furnished,Yes,No,104.9,Mid-range
+Pune,Independent House,1300,2,1,15,0,10.2,2,Unfurnished,No,No,137.5,Mid-range
+Ahmedabad,Apartment,1020,1,1,5,2,4.9,1,Semi-Furnished,No,No,72.0,Budget
+Bengaluru,Apartment,1060,1,1,5,6,4.1,2,Semi-Furnished,Yes,No,101.4,Mid-range
+Ahmedabad,Independent House,2520,5,5,9,1,10.9,2,Unfurnished,Yes,Yes,210.1,Premium
+Mumbai,Villa,2600,5,5,6,0,9.5,2,Semi-Furnished,No,No,315.6,Premium
+Bengaluru,Independent House,700,1,2,2,2,8.0,1,Unfurnished,Yes,No,68.3,Budget
+Ahmedabad,Apartment,1270,3,3,3,2,16.9,2,Semi-Furnished,No,No,93.6,Budget
+Ahmedabad,Apartment,870,2,2,10,4,9.1,0,Semi-Furnished,Yes,Yes,69.9,Budget
+Ahmedabad,Apartment,1110,2,3,4,3,3.9,0,Furnished,No,No,65.1,Budget
+Hyderabad,Apartment,1070,2,2,16,5,8.0,0,Unfurnished,No,No,79.1,Budget
+Bengaluru,Apartment,1010,2,3,12,3,14.4,2,Furnished,No,Yes,121.9,Mid-range
+Pune,Apartment,1360,3,3,11,14,8.8,1,Unfurnished,Yes,No,118.9,Mid-range
+Mumbai,Apartment,590,2,2,9,5,14.2,0,Semi-Furnished,Yes,No,109.0,Mid-range
+Ahmedabad,Independent House,1570,3,3,4,0,16.0,0,Unfurnished,No,Yes,101.7,Mid-range
+Bengaluru,Apartment,1330,3,4,13,4,9.1,1,Unfurnished,No,Yes,112.8,Mid-range
+Mumbai,Villa,2460,5,5,4,2,10.2,3,Unfurnished,No,No,280.2,Premium
+Bengaluru,Apartment,570,1,1,16,1,8.4,0,Semi-Furnished,Yes,Yes,95.2,Budget
+Bengaluru,Apartment,1320,2,2,22,9,14.4,0,Unfurnished,Yes,No,104.0,Mid-range
+Bengaluru,Apartment,1470,2,2,9,12,8.2,2,Semi-Furnished,Yes,No,143.4,Mid-range
+Ahmedabad,Apartment,1090,2,2,20,3,13.6,2,Furnished,Yes,No,60.3,Budget
+Ahmedabad,Villa,1720,3,3,3,0,11.8,2,Unfurnished,No,No,151.6,Mid-range
+Ahmedabad,Apartment,1330,2,2,12,23,2.7,1,Unfurnished,Yes,Yes,124.9,Mid-range
+Hyderabad,Apartment,550,1,2,8,18,14.0,1,Unfurnished,No,No,65.9,Budget
+Bengaluru,Villa,2970,5,5,14,0,11.1,2,Unfurnished,Yes,Yes,279.4,Premium
+Hyderabad,Villa,2310,5,5,1,2,21.2,3,Semi-Furnished,No,Yes,198.4,Premium
+Mumbai,Apartment,720,2,1,14,1,4.5,2,Semi-Furnished,Yes,No,120.5,Mid-range
+Ahmedabad,Apartment,950,1,2,5,8,11.9,1,Unfurnished,Yes,No,57.5,Budget
+Bengaluru,Apartment,1040,2,2,8,5,7.5,2,Unfurnished,Yes,Yes,112.6,Mid-range
+Ahmedabad,Apartment,890,1,2,29,0,2.9,1,Semi-Furnished,Yes,No,48.6,Budget
+Pune,Apartment,1290,2,2,12,3,2.3,2,Unfurnished,Yes,Yes,139.8,Mid-range
+Bengaluru,Apartment,950,2,2,11,7,23.9,1,Semi-Furnished,Yes,Yes,100.7,Mid-range
+Mumbai,Villa,3340,6,5,10,0,11.9,2,Furnished,No,No,357.4,Premium
+Hyderabad,Apartment,1190,2,3,18,5,8.9,1,Unfurnished,Yes,No,75.1,Budget
+Ahmedabad,Apartment,870,2,2,15,1,3.4,2,Semi-Furnished,Yes,No,70.8,Budget
+Hyderabad,Apartment,810,1,2,11,3,23.0,2,Furnished,Yes,No,44.9,Budget
+Ahmedabad,Independent House,1060,1,1,10,2,6.2,1,Semi-Furnished,Yes,No,82.5,Budget
+Mumbai,Apartment,1200,3,2,9,3,12.3,0,Semi-Furnished,Yes,Yes,145.3,Mid-range
+Bengaluru,Independent House,1640,4,5,8,2,10.8,1,Semi-Furnished,No,No,198.3,Premium
+Ahmedabad,Villa,1500,3,2,3,1,29.6,2,Semi-Furnished,No,Yes,143.2,Mid-range
+Ahmedabad,Apartment,920,2,2,12,7,10.0,0,Semi-Furnished,No,No,73.3,Budget
+Ahmedabad,Apartment,800,1,1,5,8,7.2,1,Semi-Furnished,Yes,No,57.0,Budget
+Mumbai,Apartment,1620,2,3,7,7,12.0,0,Semi-Furnished,Yes,No,160.6,Mid-range
+Hyderabad,Apartment,540,1,2,15,2,12.8,0,Semi-Furnished,Yes,No,37.8,Budget
+Bengaluru,Villa,2010,4,5,8,2,40.0,2,Semi-Furnished,Yes,No,202.6,Premium
+Hyderabad,Apartment,1470,2,2,7,0,9.9,0,Furnished,No,Yes,158.1,Mid-range
+Hyderabad,Independent House,2410,5,5,9,0,4.4,0,Unfurnished,Yes,No,217.7,Premium
+Ahmedabad,Apartment,850,2,2,6,2,8.0,0,Unfurnished,Yes,No,55.1,Budget
+Mumbai,Apartment,890,2,3,29,3,12.0,2,Unfurnished,No,No,111.8,Mid-range
+Pune,Apartment,1300,3,2,26,4,13.4,1,Unfurnished,Yes,Yes,98.2,Budget
+Hyderabad,Independent House,750,2,3,26,1,3.2,2,Semi-Furnished,Yes,No,140.8,Mid-range
+Bengaluru,Independent House,960,2,2,10,1,7.4,1,Unfurnished,No,No,133.8,Mid-range
+Bengaluru,Apartment,1010,2,1,5,4,28.6,1,Semi-Furnished,No,No,79.8,Budget
+Mumbai,Apartment,1610,4,4,16,6,5.4,2,Semi-Furnished,Yes,No,203.3,Premium
+Ahmedabad,Independent House,1600,3,4,6,0,17.1,1,Unfurnished,No,No,121.5,Mid-range
+Hyderabad,Apartment,1130,3,2,17,9,8.2,1,Unfurnished,Yes,No,107.5,Mid-range
+Pune,Villa,3420,6,5,5,0,10.3,2,Semi-Furnished,No,Yes,296.1,Premium
+Hyderabad,Apartment,1800,4,5,11,14,3.5,0,Semi-Furnished,Yes,No,154.8,Mid-range
+Ahmedabad,Apartment,910,2,3,18,2,8.7,1,Semi-Furnished,Yes,No,87.3,Budget
+Ahmedabad,Apartment,1090,3,2,7,3,11.9,1,Unfurnished,Yes,No,77.3,Budget
+Pune,Apartment,1700,4,5,7,3,10.0,0,Unfurnished,Yes,No,161.0,Mid-range
+Pune,Apartment,600,1,2,2,5,9.1,0,Unfurnished,Yes,Yes,106.4,Mid-range
+Pune,Apartment,1440,3,4,5,2,14.5,1,Unfurnished,Yes,No,131.3,Mid-range
+Hyderabad,Villa,2240,4,3,10,2,4.1,2,Furnished,No,No,234.6,Premium
+Hyderabad,Apartment,1130,2,2,11,2,12.3,1,Unfurnished,No,No,137.8,Mid-range
+Pune,Apartment,1020,1,2,13,1,2.2,1,Unfurnished,No,Yes,96.4,Budget
+Pune,Apartment,780,2,3,1,4,20.1,1,Furnished,Yes,No,72.0,Budget
+Ahmedabad,Apartment,780,1,1,6,5,9.3,0,Semi-Furnished,Yes,No,48.7,Budget
+Hyderabad,Apartment,1190,2,1,2,1,16.5,1,Semi-Furnished,Yes,No,124.0,Mid-range
+Pune,Apartment,1430,3,2,10,3,1.4,0,Semi-Furnished,No,No,92.9,Budget
+Ahmedabad,Apartment,1060,3,3,2,10,15.1,1,Furnished,Yes,No,85.8,Budget
+Pune,Apartment,1120,3,2,3,12,6.1,2,Unfurnished,Yes,No,135.0,Mid-range
+Hyderabad,Villa,3110,6,5,14,2,10.3,2,Unfurnished,Yes,Yes,282.7,Premium
+Pune,Apartment,780,2,1,5,0,15.2,1,Furnished,No,No,68.9,Budget
+Hyderabad,Independent House,2130,4,5,21,0,9.7,2,Semi-Furnished,No,No,200.2,Premium
+Hyderabad,Apartment,1370,3,3,13,11,14.1,2,Furnished,No,No,111.7,Mid-range
+Bengaluru,Apartment,1960,4,4,7,3,8.3,1,Unfurnished,Yes,No,151.1,Mid-range
+Bengaluru,Independent House,1630,3,4,16,2,21.1,1,Furnished,No,No,129.9,Mid-range
+Bengaluru,Apartment,950,2,2,7,10,9.3,1,Unfurnished,No,Yes,120.0,Mid-range
+Pune,Independent House,2150,4,4,14,2,9.4,2,Semi-Furnished,No,No,184.9,Premium
+Bengaluru,Apartment,1370,3,2,5,4,9.5,1,Furnished,Yes,No,133.5,Mid-range
+Hyderabad,Apartment,920,1,1,17,1,10.2,1,Unfurnished,Yes,No,49.1,Budget
+Pune,Independent House,1620,3,2,2,2,4.2,0,Unfurnished,No,No,134.9,Mid-range
+Hyderabad,Apartment,1280,3,3,3,6,5.3,0,Semi-Furnished,No,No,138.8,Mid-range
+Pune,Apartment,830,2,3,4,3,17.9,1,Furnished,Yes,Yes,90.6,Budget
+Hyderabad,Independent House,1620,4,4,5,0,16.4,2,Unfurnished,No,Yes,150.9,Mid-range
+Bengaluru,Independent House,1840,3,3,11,1,15.8,1,Furnished,Yes,No,157.7,Mid-range
+Mumbai,Villa,3350,6,5,8,1,13.3,2,Unfurnished,No,No,321.2,Premium
+Mumbai,Apartment,900,1,2,14,1,7.3,2,Semi-Furnished,Yes,No,145.1,Mid-range
+Hyderabad,Apartment,490,1,1,18,3,6.8,1,Unfurnished,Yes,No,87.6,Budget
+Hyderabad,Independent House,940,2,2,2,1,9.9,1,Furnished,Yes,Yes,141.4,Mid-range
+Bengaluru,Apartment,680,1,1,20,5,19.6,2,Unfurnished,Yes,No,60.6,Budget
+Pune,Independent House,1210,2,1,7,0,11.5,1,Semi-Furnished,Yes,No,128.9,Mid-range
+Bengaluru,Apartment,1050,1,2,26,11,5.2,1,Unfurnished,Yes,No,108.6,Mid-range
+Hyderabad,Apartment,710,1,1,4,2,3.7,2,Furnished,Yes,No,88.1,Budget
+Ahmedabad,Independent House,1480,3,3,1,0,16.8,1,Semi-Furnished,No,Yes,166.4,Mid-range
+Ahmedabad,Apartment,840,3,3,13,5,23.4,1,Unfurnished,No,Yes,53.5,Budget
+Mumbai,Apartment,950,2,1,12,3,3.1,1,Unfurnished,Yes,Yes,152.9,Mid-range
+Ahmedabad,Apartment,1540,2,1,3,7,17.1,2,Semi-Furnished,Yes,No,108.2,Mid-range
+Pune,Independent House,2100,5,4,3,2,13.1,0,Semi-Furnished,Yes,Yes,203.9,Premium
+Pune,Independent House,1810,4,4,15,1,6.0,1,Furnished,Yes,Yes,216.5,Premium
+Ahmedabad,Apartment,950,1,1,11,1,11.6,2,Semi-Furnished,Yes,No,52.9,Budget
+Pune,Apartment,960,2,1,7,3,4.6,1,Semi-Furnished,Yes,No,107.2,Mid-range
+Bengaluru,Villa,2980,6,5,12,0,8.8,3,Semi-Furnished,Yes,No,298.6,Premium
+Ahmedabad,Apartment,1290,3,4,10,9,10.2,1,Semi-Furnished,Yes,No,123.5,Mid-range
+Bengaluru,Apartment,800,1,2,4,3,20.9,1,Unfurnished,Yes,Yes,88.8,Budget
+Mumbai,Apartment,1110,2,1,15,2,8.5,1,Unfurnished,Yes,Yes,140.8,Mid-range
+Pune,Apartment,430,1,1,13,2,6.4,0,Unfurnished,Yes,No,56.7,Budget
+Ahmedabad,Independent House,1900,4,3,8,1,12.5,1,Semi-Furnished,Yes,No,155.0,Mid-range
+Hyderabad,Independent House,2140,5,5,15,0,14.3,2,Unfurnished,Yes,No,175.0,Premium
+Ahmedabad,Independent House,1670,3,4,28,0,6.3,0,Semi-Furnished,Yes,No,147.0,Mid-range
+Pune,Apartment,1700,3,4,3,5,5.0,2,Unfurnished,Yes,Yes,180.3,Premium
+Mumbai,Apartment,810,2,1,7,4,5.3,0,Semi-Furnished,Yes,No,131.6,Mid-range
+Mumbai,Apartment,1170,3,3,7,4,21.0,1,Unfurnished,Yes,Yes,149.5,Mid-range
+Bengaluru,Apartment,1090,3,4,14,1,14.0,1,Semi-Furnished,No,No,117.3,Mid-range
+Pune,Apartment,1070,2,3,5,6,8.2,2,Unfurnished,Yes,No,120.0,Mid-range
+Bengaluru,Apartment,1060,3,3,14,7,18.9,1,Unfurnished,Yes,Yes,87.5,Budget
+Bengaluru,Apartment,1140,3,2,6,13,6.2,0,Unfurnished,No,No,119.1,Mid-range
+Pune,Apartment,1380,3,3,3,6,9.7,2,Semi-Furnished,Yes,No,145.2,Mid-range
+Bengaluru,Independent House,2420,5,5,9,1,4.6,2,Semi-Furnished,Yes,No,200.3,Premium
+Ahmedabad,Apartment,1100,2,2,5,2,18.4,1,Unfurnished,Yes,Yes,81.7,Budget
+Ahmedabad,Apartment,1370,2,3,9,14,5.9,0,Semi-Furnished,No,No,107.1,Mid-range
+Hyderabad,Independent House,1480,2,3,11,0,6.0,1,Semi-Furnished,No,No,148.2,Mid-range
+Ahmedabad,Independent House,2140,4,5,2,2,12.7,1,Semi-Furnished,No,Yes,195.1,Premium
+Ahmedabad,Independent House,1460,3,2,6,2,2.1,1,Semi-Furnished,Yes,No,127.1,Mid-range
+Bengaluru,Apartment,1460,3,4,9,3,3.9,0,Unfurnished,No,Yes,131.4,Mid-range
+Mumbai,Independent House,2790,5,5,15,1,15.5,1,Semi-Furnished,No,No,229.7,Premium
+Hyderabad,Apartment,1060,2,2,14,14,5.3,2,Semi-Furnished,Yes,No,129.7,Mid-range
+Bengaluru,Apartment,400,1,1,4,4,35.4,0,Semi-Furnished,Yes,No,48.9,Budget
+Mumbai,Apartment,920,2,3,7,7,11.2,2,Unfurnished,Yes,No,167.8,Mid-range
+Ahmedabad,Apartment,1510,3,4,12,8,2.9,1,Semi-Furnished,Yes,No,112.8,Mid-range
+Hyderabad,Apartment,1280,2,2,7,8,24.1,1,Unfurnished,No,No,95.2,Budget
+Pune,Apartment,1180,3,2,5,5,11.2,2,Semi-Furnished,Yes,No,88.4,Budget
+Ahmedabad,Independent House,2250,5,5,8,1,9.0,0,Unfurnished,No,Yes,164.2,Mid-range
+Bengaluru,Apartment,1260,2,2,11,6,11.2,2,Unfurnished,Yes,No,122.1,Mid-range
+Pune,Apartment,1500,3,2,4,2,2.9,1,Semi-Furnished,Yes,No,146.7,Mid-range
+Hyderabad,Apartment,1400,3,4,13,3,9.9,1,Furnished,Yes,Yes,178.2,Premium
+Ahmedabad,Apartment,1600,3,2,9,1,5.5,1,Unfurnished,Yes,No,104.1,Mid-range
+Ahmedabad,Apartment,1220,3,4,13,6,9.5,1,Semi-Furnished,Yes,Yes,97.6,Budget
+Mumbai,Apartment,1400,3,3,8,7,7.4,1,Semi-Furnished,Yes,No,165.4,Mid-range
+Ahmedabad,Apartment,1000,1,1,25,7,10.8,2,Furnished,Yes,No,52.6,Budget
+Pune,Independent House,1530,3,2,11,0,8.2,0,Semi-Furnished,No,No,164.7,Mid-range
+Pune,Villa,3740,6,5,14,2,7.1,3,Unfurnished,Yes,No,324.8,Premium
+Hyderabad,Apartment,1170,2,2,13,4,5.1,1,Unfurnished,Yes,No,121.7,Mid-range
+Hyderabad,Apartment,1370,3,3,7,4,3.0,1,Semi-Furnished,Yes,No,132.8,Mid-range
+Hyderabad,Independent House,1860,4,5,10,0,2.6,1,Unfurnished,No,No,176.6,Premium
+Ahmedabad,Villa,2480,5,4,5,2,4.0,3,Furnished,No,No,250.0,Premium
+Pune,Apartment,1100,2,3,24,3,14.8,2,Furnished,Yes,Yes,100.8,Mid-range
+Mumbai,Independent House,2450,5,5,12,2,4.9,0,Furnished,No,Yes,270.2,Premium
+Hyderabad,Villa,3110,6,5,4,1,6.4,3,Unfurnished,Yes,Yes,294.5,Premium
+Bengaluru,Independent House,1030,2,2,20,1,6.4,1,Semi-Furnished,No,No,107.0,Mid-range
+Bengaluru,Apartment,1030,2,3,8,3,7.5,1,Semi-Furnished,No,No,113.6,Mid-range
+Bengaluru,Apartment,1690,3,3,15,1,13.3,2,Unfurnished,Yes,No,129.1,Mid-range
+Ahmedabad,Apartment,1030,2,1,2,1,8.1,1,Unfurnished,Yes,No,77.4,Budget
+Pune,Apartment,510,1,2,18,9,16.5,1,Unfurnished,Yes,Yes,61.3,Budget
+Hyderabad,Apartment,1720,3,3,11,1,4.0,0,Semi-Furnished,No,No,131.3,Mid-range
+Pune,Apartment,1330,3,2,4,4,15.5,1,Furnished,Yes,No,105.3,Mid-range
+Mumbai,Apartment,1080,2,3,11,8,22.4,1,Furnished,No,No,140.0,Mid-range
+Hyderabad,Apartment,980,1,1,22,1,9.8,1,Unfurnished,Yes,Yes,71.3,Budget
+Bengaluru,Independent House,2290,4,3,5,0,4.7,2,Semi-Furnished,Yes,No,221.7,Premium
+Mumbai,Apartment,920,2,2,5,3,13.4,0,Unfurnished,No,No,138.9,Mid-range
+Hyderabad,Apartment,1480,4,3,7,3,9.9,0,Unfurnished,No,No,95.7,Budget
+Mumbai,Independent House,2040,4,5,9,0,12.0,1,Unfurnished,Yes,No,268.2,Premium
+Hyderabad,Independent House,1910,4,3,16,0,16.8,1,Semi-Furnished,No,No,148.0,Mid-range
+Mumbai,Villa,2880,6,5,12,0,7.7,2,Semi-Furnished,No,No,320.2,Premium
+Pune,Independent House,1720,4,4,7,2,7.0,2,Furnished,No,No,163.6,Mid-range
+Hyderabad,Independent House,2270,4,4,10,2,39.6,1,Furnished,No,No,177.2,Premium
+Hyderabad,Apartment,810,2,3,25,4,13.5,1,Unfurnished,Yes,No,66.9,Budget
+Ahmedabad,Apartment,560,1,2,13,1,18.6,1,Semi-Furnished,Yes,No,26.8,Budget
+Pune,Apartment,1300,3,2,8,3,16.2,1,Unfurnished,Yes,Yes,101.2,Mid-range
+Mumbai,Apartment,1310,2,1,7,0,18.7,1,Semi-Furnished,Yes,No,139.3,Mid-range
+Hyderabad,Villa,3060,6,5,10,1,12.3,3,Semi-Furnished,No,No,282.5,Premium
+Ahmedabad,Apartment,1230,3,3,16,4,17.4,2,Unfurnished,Yes,No,83.0,Budget
+Pune,Apartment,990,2,2,5,8,6.4,1,Unfurnished,No,No,87.2,Budget
+Ahmedabad,Apartment,1360,3,2,14,5,3.0,1,Unfurnished,No,Yes,87.4,Budget
+Ahmedabad,Apartment,1080,2,1,8,9,5.4,0,Unfurnished,No,No,49.3,Budget
+Mumbai,Apartment,940,2,2,9,2,9.0,1,Furnished,No,Yes,146.2,Mid-range
+Hyderabad,Apartment,1000,3,3,38,11,8.2,2,Unfurnished,Yes,No,93.4,Budget
+Pune,Villa,3910,6,5,13,1,9.9,2,Semi-Furnished,No,No,320.6,Premium
+Hyderabad,Apartment,530,1,2,6,0,6.1,2,Furnished,Yes,No,102.7,Mid-range
+Ahmedabad,Independent House,2020,4,5,11,2,2.2,1,Semi-Furnished,Yes,No,178.0,Premium
+Pune,Independent House,1040,2,3,16,2,7.6,0,Semi-Furnished,Yes,No,117.0,Mid-range
+Bengaluru,Apartment,1060,2,2,13,3,3.7,1,Furnished,No,No,113.8,Mid-range
+Hyderabad,Apartment,960,2,3,1,3,9.7,0,Unfurnished,Yes,Yes,80.1,Budget
+Mumbai,Independent House,860,1,1,8,2,12.6,0,Unfurnished,Yes,No,128.5,Mid-range
+Hyderabad,Apartment,1230,3,3,12,9,7.5,1,Semi-Furnished,Yes,No,115.2,Mid-range
+Hyderabad,Villa,2590,5,5,11,0,4.5,3,Semi-Furnished,Yes,No,248.1,Premium
+Bengaluru,Apartment,410,1,2,6,10,10.2,1,Semi-Furnished,Yes,Yes,84.2,Budget
+Mumbai,Independent House,2180,4,4,14,0,40.0,1,Unfurnished,Yes,No,193.7,Premium
+Bengaluru,Independent House,2450,5,4,18,1,13.5,1,Semi-Furnished,Yes,No,191.9,Premium
+Mumbai,Apartment,1590,3,4,2,11,14.1,1,Semi-Furnished,Yes,No,182.7,Premium
+Bengaluru,Apartment,1220,3,2,2,2,7.0,1,Furnished,Yes,Yes,181.2,Premium
+Mumbai,Villa,2830,5,5,11,2,5.6,2,Unfurnished,No,No,277.9,Premium
+Ahmedabad,Apartment,1540,2,2,14,2,18.7,1,Unfurnished,Yes,No,76.8,Budget
+Bengaluru,Apartment,1660,3,3,5,2,1.8,1,Furnished,Yes,No,155.1,Mid-range
+Hyderabad,Apartment,1470,3,2,1,7,6.0,1,Semi-Furnished,Yes,No,125.8,Mid-range
+Hyderabad,Apartment,790,2,2,8,0,25.5,1,Unfurnished,No,No,47.8,Budget
+Bengaluru,Independent House,1890,4,5,11,1,9.3,0,Unfurnished,Yes,Yes,181.1,Premium
+Mumbai,Independent House,2000,3,2,7,0,3.2,0,Semi-Furnished,Yes,No,231.3,Premium
+Mumbai,Apartment,500,1,1,17,2,12.9,0,Semi-Furnished,No,No,107.7,Mid-range
+Pune,Independent House,2010,4,5,11,2,7.5,0,Semi-Furnished,Yes,No,198.0,Premium
+Bengaluru,Apartment,1850,4,5,5,8,2.8,1,Furnished,No,No,210.0,Premium
+Bengaluru,Apartment,1310,3,3,5,9,11.4,2,Unfurnished,Yes,No,115.3,Mid-range
+Pune,Apartment,1590,3,3,9,11,10.3,2,Unfurnished,Yes,No,130.3,Mid-range
+Ahmedabad,Villa,2900,6,5,6,0,10.0,3,Semi-Furnished,Yes,No,268.5,Premium
+Ahmedabad,Apartment,1080,2,2,2,4,13.4,1,Furnished,Yes,Yes,116.2,Mid-range
+Bengaluru,Apartment,1230,2,2,10,3,4.3,0,Unfurnished,Yes,No,146.9,Mid-range
+Hyderabad,Apartment,830,2,2,5,3,12.1,1,Semi-Furnished,No,Yes,110.6,Mid-range
+Mumbai,Independent House,1370,3,3,6,2,10.8,2,Unfurnished,No,No,198.1,Premium
+Hyderabad,Apartment,1520,3,2,3,2,18.5,2,Unfurnished,No,No,155.8,Mid-range
+Mumbai,Apartment,1550,2,3,23,10,6.0,2,Furnished,Yes,Yes,200.6,Premium
+Pune,Independent House,1350,3,3,13,2,20.5,1,Unfurnished,No,No,101.0,Mid-range
+Bengaluru,Apartment,1420,4,5,26,1,16.0,1,Unfurnished,No,Yes,133.2,Mid-range
+Ahmedabad,Apartment,1070,2,2,7,10,9.1,1,Semi-Furnished,No,No,59.8,Budget
+Hyderabad,Apartment,1210,2,3,13,5,10.0,0,Semi-Furnished,Yes,No,106.9,Mid-range
+Bengaluru,Apartment,1250,3,4,10,14,1.9,0,Semi-Furnished,Yes,No,118.3,Mid-range
+Mumbai,Apartment,1430,4,5,5,13,9.8,0,Semi-Furnished,Yes,No,186.5,Premium
+Bengaluru,Independent House,1840,3,3,7,0,15.4,1,Unfurnished,No,No,156.7,Mid-range
+Ahmedabad,Apartment,1570,3,3,13,4,8.2,0,Semi-Furnished,No,No,114.9,Mid-range
+Pune,Independent House,1940,3,2,3,0,18.5,1,Unfurnished,No,No,159.1,Mid-range
+Ahmedabad,Villa,3140,6,5,17,2,13.0,2,Unfurnished,Yes,Yes,244.2,Premium
+Ahmedabad,Apartment,830,2,2,9,3,30.2,2,Semi-Furnished,Yes,No,80.6,Budget
+Bengaluru,Apartment,1810,4,5,15,7,6.2,0,Unfurnished,Yes,Yes,181.3,Premium
+Bengaluru,Villa,3060,6,5,11,0,14.5,2,Furnished,Yes,No,300.3,Premium
+Bengaluru,Apartment,1340,3,3,2,6,3.8,0,Furnished,Yes,No,128.2,Mid-range
+Mumbai,Independent House,1080,2,1,8,1,8.7,1,Furnished,No,No,151.3,Mid-range
+Bengaluru,Independent House,1430,4,4,17,2,13.5,1,Unfurnished,No,No,160.3,Mid-range
+Bengaluru,Apartment,1510,3,3,9,1,15.0,0,Unfurnished,No,Yes,133.2,Mid-range
+Ahmedabad,Apartment,1190,2,1,8,5,7.8,1,Furnished,Yes,No,93.0,Budget
+Pune,Apartment,470,1,1,9,4,19.7,2,Semi-Furnished,Yes,Yes,65.3,Budget
+Hyderabad,Apartment,1440,3,4,1,3,22.3,0,Semi-Furnished,No,No,87.8,Budget
+Mumbai,Apartment,920,2,1,18,5,6.3,0,Furnished,No,No,125.0,Mid-range
+Ahmedabad,Apartment,1570,4,4,1,2,8.8,2,Unfurnished,No,No,145.9,Mid-range
+Hyderabad,Independent House,1760,3,3,21,2,8.3,1,Unfurnished,No,No,157.6,Mid-range
+Bengaluru,Villa,2910,6,5,6,0,7.0,2,Semi-Furnished,Yes,No,292.9,Premium
+Ahmedabad,Independent House,2330,5,4,12,2,21.5,1,Semi-Furnished,No,No,183.1,Premium
+Pune,Apartment,800,2,3,1,4,21.3,1,Unfurnished,Yes,Yes,66.6,Budget
+Mumbai,Apartment,770,1,1,14,3,8.4,0,Semi-Furnished,Yes,Yes,111.7,Mid-range
+Bengaluru,Apartment,1040,3,2,13,10,14.4,1,Semi-Furnished,Yes,Yes,153.3,Mid-range
+Pune,Apartment,1370,3,2,12,1,18.4,1,Semi-Furnished,Yes,No,111.0,Mid-range
+Mumbai,Villa,2070,4,4,1,0,11.5,2,Unfurnished,No,Yes,264.7,Premium
+Pune,Apartment,550,1,1,4,6,8.0,0,Semi-Furnished,Yes,No,63.0,Budget
+Mumbai,Apartment,1370,2,2,11,4,6.0,0,Semi-Furnished,Yes,No,148.7,Mid-range
+Pune,Independent House,1530,3,2,18,1,15.3,1,Furnished,Yes,No,138.5,Mid-range
+Hyderabad,Apartment,970,2,2,4,7,4.0,2,Unfurnished,Yes,No,111.9,Mid-range
+Pune,Apartment,490,1,2,4,3,8.2,2,Furnished,No,Yes,86.8,Budget
+Pune,Apartment,880,2,1,11,1,7.3,1,Semi-Furnished,Yes,No,62.3,Budget
+Mumbai,Apartment,1100,3,2,36,3,3.8,1,Semi-Furnished,Yes,Yes,154.4,Mid-range
+Ahmedabad,Independent House,2220,4,5,5,2,9.3,1,Unfurnished,Yes,No,169.2,Mid-range
+Ahmedabad,Apartment,850,2,2,6,2,8.7,2,Unfurnished,Yes,No,53.8,Budget
+Pune,Villa,3710,6,5,6,1,5.2,2,Semi-Furnished,Yes,No,342.3,Premium
+Bengaluru,Independent House,1490,3,3,8,0,21.0,0,Unfurnished,Yes,No,173.9,Mid-range
+Bengaluru,Independent House,1490,3,3,19,0,15.3,1,Unfurnished,No,Yes,175.5,Premium
+Mumbai,Apartment,1610,3,2,8,9,10.1,1,Furnished,Yes,No,201.8,Premium
+Pune,Apartment,1170,3,2,38,6,16.8,1,Unfurnished,No,No,52.3,Budget
+Pune,Independent House,1550,3,3,9,2,19.2,2,Furnished,Yes,Yes,160.0,Mid-range
+Ahmedabad,Apartment,1050,3,2,20,2,21.6,1,Semi-Furnished,Yes,No,63.1,Budget
+Hyderabad,Apartment,1550,3,4,7,8,6.2,2,Furnished,Yes,Yes,167.2,Mid-range
+Mumbai,Independent House,2460,4,4,3,2,16.8,0,Unfurnished,No,Yes,266.7,Premium
+Bengaluru,Apartment,830,2,3,8,12,8.7,1,Semi-Furnished,No,No,70.2,Budget
+Hyderabad,Independent House,1780,4,4,12,0,11.2,0,Semi-Furnished,No,Yes,161.6,Mid-range
+Pune,Villa,2850,6,5,4,1,6.4,2,Furnished,No,No,290.6,Premium
+Mumbai,Independent House,1360,3,3,18,0,9.8,2,Unfurnished,Yes,Yes,178.7,Premium
+Hyderabad,Apartment,1080,2,1,6,4,16.9,2,Unfurnished,No,No,75.1,Budget
+Ahmedabad,Independent House,1800,3,4,3,0,24.9,0,Furnished,Yes,No,147.0,Mid-range
+Pune,Apartment,1480,3,3,33,19,9.2,2,Unfurnished,Yes,No,137.8,Mid-range
+Ahmedabad,Independent House,2340,4,3,4,2,5.3,0,Semi-Furnished,No,No,148.3,Mid-range
+Ahmedabad,Independent House,1650,3,3,6,0,27.1,1,Unfurnished,No,No,76.6,Budget
+Ahmedabad,Independent House,1700,4,4,14,1,6.1,1,Unfurnished,No,No,116.8,Mid-range
+Hyderabad,Apartment,1320,3,2,6,4,3.0,0,Semi-Furnished,Yes,Yes,110.2,Mid-range
+Hyderabad,Apartment,910,1,1,4,0,6.8,0,Semi-Furnished,No,No,51.1,Budget
+Pune,Apartment,1290,2,3,5,2,2.0,0,Semi-Furnished,Yes,No,105.7,Mid-range
+Pune,Apartment,1070,3,3,27,10,18.7,1,Semi-Furnished,Yes,Yes,114.9,Mid-range
+Mumbai,Apartment,780,1,1,13,6,5.8,1,Semi-Furnished,Yes,No,121.9,Mid-range
+Bengaluru,Apartment,780,1,1,14,7,4.4,0,Furnished,No,No,88.0,Budget
+Hyderabad,Apartment,1580,3,3,10,11,10.6,1,Unfurnished,Yes,Yes,127.4,Mid-range
+Pune,Independent House,1730,3,2,11,0,24.9,2,Unfurnished,No,No,130.0,Mid-range
+Mumbai,Villa,3700,6,5,6,2,13.1,2,Unfurnished,Yes,No,388.3,Premium
+Pune,Apartment,930,2,2,9,4,4.0,1,Semi-Furnished,Yes,No,82.7,Budget
+Pune,Independent House,1930,4,4,1,1,32.8,1,Unfurnished,Yes,Yes,189.7,Premium
+Mumbai,Independent House,2880,6,5,16,0,12.2,1,Semi-Furnished,No,No,277.9,Premium
+Hyderabad,Apartment,750,2,1,6,3,17.5,1,Semi-Furnished,Yes,No,71.8,Budget
+Bengaluru,Apartment,470,1,1,3,4,3.4,1,Semi-Furnished,No,Yes,97.8,Budget
+Hyderabad,Independent House,2380,5,5,10,2,29.5,1,Furnished,Yes,No,202.1,Premium
+Bengaluru,Villa,2350,5,5,7,0,7.7,3,Semi-Furnished,No,Yes,300.8,Premium
+Pune,Independent House,1790,4,3,16,1,3.2,1,Semi-Furnished,Yes,Yes,187.2,Premium
+Pune,Villa,2480,5,5,8,2,11.4,3,Unfurnished,Yes,Yes,266.0,Premium
+Pune,Villa,2950,6,5,5,1,17.5,2,Semi-Furnished,No,Yes,263.5,Premium
+Ahmedabad,Apartment,790,2,2,8,7,14.4,1,Unfurnished,No,Yes,72.6,Budget
+Mumbai,Apartment,1040,2,3,22,8,14.2,0,Furnished,Yes,No,124.7,Mid-range
+Pune,Apartment,1250,2,3,16,9,13.6,0,Semi-Furnished,No,No,90.9,Budget
+Hyderabad,Villa,2250,4,4,13,0,10.8,3,Unfurnished,No,Yes,274.8,Premium
+Bengaluru,Apartment,870,2,2,17,1,3.4,1,Unfurnished,No,No,46.6,Budget
+Bengaluru,Apartment,990,2,1,13,7,8.7,1,Semi-Furnished,No,Yes,110.3,Mid-range
+Pune,Independent House,1160,2,2,4,2,7.9,1,Furnished,No,No,129.5,Mid-range
+Hyderabad,Apartment,960,2,2,14,2,21.6,0,Unfurnished,Yes,No,60.2,Budget
+Mumbai,Independent House,1850,3,4,18,2,18.7,2,Unfurnished,Yes,No,197.3,Premium
+Bengaluru,Apartment,970,2,2,19,8,7.2,1,Semi-Furnished,Yes,No,106.8,Mid-range
+Bengaluru,Villa,2650,5,5,3,0,15.9,3,Furnished,No,Yes,280.8,Premium
+Mumbai,Independent House,1790,3,3,6,0,9.5,1,Furnished,Yes,Yes,238.5,Premium
+Bengaluru,Apartment,880,2,2,5,3,3.0,1,Unfurnished,No,No,93.5,Budget
+Ahmedabad,Independent House,2110,4,5,7,0,1.9,1,Semi-Furnished,Yes,No,220.1,Premium
+Hyderabad,Apartment,1570,3,3,12,1,14.7,0,Semi-Furnished,No,No,107.7,Mid-range
+Ahmedabad,Apartment,950,2,2,10,3,4.8,1,Semi-Furnished,Yes,No,88.1,Budget
+Bengaluru,Independent House,2020,3,3,10,0,4.8,2,Semi-Furnished,No,No,178.4,Premium
+Mumbai,Independent House,1690,3,4,3,1,6.2,1,Semi-Furnished,No,No,230.0,Premium
+Hyderabad,Apartment,1220,3,4,5,5,14.9,0,Semi-Furnished,Yes,No,129.6,Mid-range
+Pune,Apartment,1620,3,2,20,21,18.8,1,Unfurnished,Yes,Yes,127.1,Mid-range
+Ahmedabad,Independent House,2030,4,4,18,1,18.6,0,Unfurnished,No,Yes,119.1,Mid-range
+Mumbai,Apartment,510,1,1,8,1,2.8,0,Semi-Furnished,No,No,93.3,Budget
+Ahmedabad,Apartment,1250,2,2,14,1,6.0,1,Unfurnished,No,Yes,113.2,Mid-range
+Ahmedabad,Apartment,1510,3,2,11,2,5.4,1,Semi-Furnished,Yes,No,95.4,Budget
+Pune,Apartment,1030,2,2,16,15,14.9,0,Furnished,Yes,No,100.6,Mid-range
+Ahmedabad,Independent House,2250,4,4,15,1,6.1,0,Furnished,No,No,152.4,Mid-range
+Hyderabad,Apartment,870,1,1,9,2,9.0,2,Unfurnished,Yes,No,97.6,Budget
+Hyderabad,Apartment,610,1,1,13,2,15.7,1,Unfurnished,No,No,29.5,Budget
+Pune,Villa,2880,6,5,11,1,10.2,2,Semi-Furnished,Yes,No,251.9,Premium
+Ahmedabad,Apartment,520,1,1,9,8,12.2,1,Semi-Furnished,No,No,19.1,Budget
+Ahmedabad,Independent House,1690,3,4,7,0,8.8,1,Unfurnished,No,Yes,133.3,Mid-range
+Pune,Apartment,1520,4,5,25,5,17.7,1,Furnished,No,No,127.4,Mid-range
+Ahmedabad,Independent House,940,2,3,9,1,18.7,1,Unfurnished,Yes,Yes,91.2,Budget
+Bengaluru,Independent House,1220,3,3,14,2,13.6,0,Unfurnished,No,Yes,112.9,Mid-range
+Ahmedabad,Independent House,1340,3,4,24,1,18.8,2,Semi-Furnished,No,No,95.9,Budget
+Pune,Apartment,1080,1,1,13,15,39.4,1,Semi-Furnished,No,Yes,33.6,Budget
+Pune,Apartment,980,1,1,12,6,15.6,2,Semi-Furnished,No,Yes,92.3,Budget
+Pune,Independent House,2430,5,4,9,2,9.7,1,Semi-Furnished,No,Yes,223.6,Premium
+Ahmedabad,Apartment,1410,2,2,12,6,12.3,0,Furnished,Yes,No,93.7,Budget
+Ahmedabad,Apartment,1260,2,2,7,4,19.9,1,Unfurnished,No,No,67.0,Budget
+Mumbai,Apartment,1150,2,2,40,1,7.6,1,Semi-Furnished,No,Yes,159.8,Mid-range
+Ahmedabad,Villa,3020,5,5,3,2,7.2,2,Unfurnished,No,No,247.1,Premium
+Hyderabad,Independent House,1410,2,2,8,2,12.2,1,Semi-Furnished,No,Yes,120.2,Mid-range
+Hyderabad,Apartment,1380,3,2,13,7,9.6,0,Semi-Furnished,Yes,No,123.5,Mid-range
+Pune,Independent House,1300,2,2,12,1,5.3,1,Semi-Furnished,Yes,Yes,121.5,Mid-range
+Pune,Apartment,1380,2,2,7,7,11.1,1,Unfurnished,Yes,No,104.5,Mid-range
+Bengaluru,Apartment,1490,3,2,2,8,22.4,1,Furnished,Yes,No,128.6,Mid-range
+Mumbai,Apartment,1170,2,1,3,4,13.3,1,Semi-Furnished,Yes,No,137.2,Mid-range
+Pune,Apartment,1040,2,2,10,2,4.6,1,Furnished,Yes,No,104.6,Mid-range
+Pune,Apartment,1230,2,2,1,7,14.6,1,Semi-Furnished,Yes,No,122.7,Mid-range
+Pune,Independent House,510,1,1,13,0,8.4,1,Furnished,Yes,No,100.7,Mid-range
+Hyderabad,Independent House,1940,4,4,19,0,31.7,0,Semi-Furnished,No,No,145.4,Mid-range
+Bengaluru,Apartment,1060,2,2,15,5,13.9,1,Semi-Furnished,Yes,No,109.1,Mid-range
+Pune,Apartment,1080,2,1,17,4,6.7,2,Semi-Furnished,No,No,80.2,Budget
+Pune,Apartment,1330,3,3,1,3,15.3,1,Semi-Furnished,Yes,Yes,91.8,Budget
+Mumbai,Villa,2760,5,4,7,1,11.6,3,Semi-Furnished,No,Yes,320.3,Premium
+Ahmedabad,Villa,2170,4,3,4,0,21.2,2,Semi-Furnished,No,Yes,150.6,Mid-range
+Hyderabad,Villa,2720,5,4,2,1,7.2,2,Semi-Furnished,Yes,No,233.5,Premium
+Bengaluru,Apartment,1120,2,2,6,18,13.9,2,Semi-Furnished,No,No,113.0,Mid-range
+Ahmedabad,Apartment,1140,3,2,23,6,3.4,1,Semi-Furnished,No,Yes,90.8,Budget
+Ahmedabad,Apartment,1150,2,3,28,6,10.8,0,Semi-Furnished,No,No,50.0,Budget
+Ahmedabad,Apartment,1440,3,3,4,4,4.6,1,Semi-Furnished,Yes,No,145.1,Mid-range
+Mumbai,Apartment,740,2,3,9,3,11.3,2,Semi-Furnished,No,No,140.3,Mid-range
+Ahmedabad,Apartment,1160,2,3,11,0,12.9,0,Semi-Furnished,Yes,No,73.1,Budget
+Ahmedabad,Villa,3510,6,5,7,0,13.6,2,Furnished,No,No,303.1,Premium
+Ahmedabad,Apartment,530,1,2,20,1,7.2,2,Unfurnished,No,Yes,69.1,Budget
+Ahmedabad,Apartment,1160,3,2,6,1,11.0,0,Unfurnished,No,No,76.4,Budget
+Hyderabad,Independent House,1540,3,3,5,1,19.6,1,Unfurnished,No,Yes,126.2,Mid-range
+Pune,Apartment,980,3,3,4,11,26.5,0,Semi-Furnished,Yes,Yes,86.0,Budget
+Hyderabad,Independent House,1390,3,3,7,2,11.2,0,Semi-Furnished,No,No,105.8,Mid-range
+Hyderabad,Apartment,1040,2,1,0,2,19.9,1,Semi-Furnished,Yes,No,87.2,Budget
+Mumbai,Independent House,2630,5,5,7,2,5.6,1,Unfurnished,Yes,No,257.9,Premium
+Ahmedabad,Apartment,680,1,2,10,3,7.9,0,Furnished,No,Yes,57.3,Budget
+Mumbai,Apartment,710,1,2,10,7,12.0,2,Semi-Furnished,Yes,No,134.1,Mid-range
+Hyderabad,Independent House,1210,3,3,4,1,9.6,0,Semi-Furnished,No,No,92.1,Budget
+Ahmedabad,Apartment,1670,4,3,10,5,9.0,2,Unfurnished,Yes,No,101.3,Mid-range
+Bengaluru,Apartment,950,2,2,10,6,18.7,0,Unfurnished,Yes,No,77.0,Budget
+Mumbai,Apartment,1090,2,2,10,5,5.1,1,Unfurnished,Yes,No,149.0,Mid-range
+Pune,Apartment,970,2,2,15,1,5.4,1,Semi-Furnished,Yes,No,83.0,Budget
+Mumbai,Independent House,1380,2,2,3,0,4.1,1,Semi-Furnished,No,No,180.4,Premium
+Hyderabad,Apartment,1020,3,3,7,5,12.2,1,Unfurnished,No,No,80.8,Budget
+Hyderabad,Apartment,1910,3,2,2,0,8.3,2,Unfurnished,No,No,119.3,Mid-range
+Mumbai,Apartment,1560,3,3,14,6,17.6,0,Unfurnished,Yes,No,149.8,Mid-range
+Pune,Independent House,1420,2,2,4,1,11.6,2,Semi-Furnished,No,No,126.1,Mid-range
+Bengaluru,Apartment,1310,2,1,17,10,7.1,1,Unfurnished,Yes,Yes,119.7,Mid-range
+Pune,Independent House,1430,2,3,17,1,6.4,2,Unfurnished,Yes,No,136.2,Mid-range
+Bengaluru,Independent House,1000,2,2,8,2,1.9,1,Unfurnished,No,Yes,143.3,Mid-range
+Hyderabad,Apartment,1440,4,5,7,5,9.2,1,Semi-Furnished,Yes,No,160.3,Mid-range
+Ahmedabad,Independent House,2320,4,4,2,2,4.6,1,Furnished,No,Yes,192.2,Premium
+Pune,Apartment,1450,2,1,9,12,18.9,1,Semi-Furnished,Yes,No,74.8,Budget
+Pune,Apartment,940,2,3,15,2,8.1,2,Unfurnished,No,No,104.4,Mid-range
+Ahmedabad,Independent House,1720,3,3,11,0,3.6,2,Furnished,No,Yes,167.0,Mid-range
+Ahmedabad,Villa,3210,6,5,22,0,21.2,2,Furnished,Yes,No,233.9,Premium
+Pune,Apartment,1230,2,2,7,1,9.3,0,Semi-Furnished,No,No,97.2,Budget
+Ahmedabad,Apartment,970,2,2,7,12,14.6,2,Unfurnished,No,Yes,93.2,Budget
+Ahmedabad,Apartment,570,1,1,4,8,7.1,1,Semi-Furnished,No,Yes,86.3,Budget
+Bengaluru,Apartment,1140,3,3,31,5,21.7,1,Furnished,No,No,96.2,Budget
+Bengaluru,Apartment,1460,3,3,2,2,5.8,0,Semi-Furnished,Yes,No,167.5,Mid-range
+Bengaluru,Apartment,700,1,1,14,13,8.3,0,Semi-Furnished,No,No,52.2,Budget
+Pune,Apartment,1310,2,1,15,2,2.9,1,Semi-Furnished,No,No,96.4,Budget
+Mumbai,Apartment,1210,2,1,15,1,21.4,1,Furnished,Yes,No,130.9,Mid-range
+Hyderabad,Independent House,2140,4,5,4,1,6.6,2,Unfurnished,No,No,202.0,Premium
+Ahmedabad,Independent House,2190,3,3,8,2,12.4,2,Unfurnished,No,No,177.4,Premium
+Ahmedabad,Independent House,1490,3,4,13,1,13.5,0,Furnished,No,No,122.9,Mid-range
+Bengaluru,Apartment,570,1,1,5,5,19.3,0,Unfurnished,No,No,35.0,Budget
+Ahmedabad,Apartment,920,2,2,7,2,11.8,1,Semi-Furnished,No,No,39.7,Budget
+Hyderabad,Apartment,1390,3,4,5,3,9.7,1,Unfurnished,Yes,No,158.6,Mid-range
+Mumbai,Apartment,920,2,2,9,16,18.1,0,Unfurnished,Yes,No,133.5,Mid-range
+Ahmedabad,Apartment,870,2,2,9,4,13.3,1,Unfurnished,Yes,No,66.3,Budget
+Ahmedabad,Apartment,500,1,1,24,12,8.8,2,Semi-Furnished,Yes,No,30.9,Budget
+Mumbai,Independent House,2590,5,4,13,0,21.9,0,Semi-Furnished,No,No,236.9,Premium
+Hyderabad,Apartment,1370,3,3,3,10,14.0,2,Semi-Furnished,Yes,No,116.8,Mid-range
+Ahmedabad,Independent House,2150,4,4,3,2,4.3,1,Unfurnished,Yes,No,183.6,Premium
+Mumbai,Apartment,1420,3,2,15,8,24.3,1,Furnished,Yes,Yes,148.1,Mid-range
+Mumbai,Independent House,2060,3,3,9,2,7.0,1,Semi-Furnished,No,No,214.5,Premium
+Hyderabad,Apartment,1020,2,2,30,3,19.2,1,Furnished,Yes,No,64.3,Budget
+Hyderabad,Apartment,1050,2,2,30,1,3.7,1,Semi-Furnished,Yes,No,32.7,Budget
+Pune,Apartment,960,2,1,4,8,18.1,0,Unfurnished,Yes,No,64.2,Budget
+Ahmedabad,Villa,4000,6,5,11,0,4.5,3,Semi-Furnished,No,Yes,306.0,Premium
+Hyderabad,Apartment,1280,2,3,3,2,11.6,2,Furnished,No,No,120.4,Mid-range
+Pune,Apartment,950,2,2,14,1,13.7,0,Unfurnished,Yes,Yes,81.5,Budget
+Bengaluru,Apartment,1250,2,2,26,12,8.9,1,Semi-Furnished,No,Yes,145.4,Mid-range
+Bengaluru,Independent House,1350,2,2,10,1,10.4,1,Semi-Furnished,Yes,Yes,160.6,Mid-range
+Ahmedabad,Apartment,1600,3,3,6,4,5.2,0,Unfurnished,Yes,No,119.1,Mid-range
+Hyderabad,Apartment,880,1,1,12,2,16.9,0,Semi-Furnished,Yes,No,72.5,Budget
+Pune,Apartment,1270,2,2,17,8,12.0,2,Unfurnished,Yes,No,112.6,Mid-range
+Mumbai,Villa,3390,6,5,17,0,5.8,3,Unfurnished,No,No,343.4,Premium
+Pune,Apartment,1230,3,4,6,13,12.3,0,Furnished,Yes,No,132.1,Mid-range
+Hyderabad,Apartment,1130,2,2,5,10,12.5,0,Semi-Furnished,Yes,Yes,125.8,Mid-range
+Hyderabad,Villa,2810,5,4,10,2,10.7,2,Semi-Furnished,No,No,209.1,Premium
+Pune,Apartment,1080,2,3,7,4,1.9,2,Semi-Furnished,Yes,Yes,168.3,Mid-range
+Bengaluru,Apartment,910,3,2,20,4,8.1,0,Furnished,Yes,Yes,144.6,Mid-range
+Bengaluru,Apartment,950,2,2,7,7,16.8,2,Semi-Furnished,Yes,Yes,122.9,Mid-range
+Hyderabad,Apartment,1590,3,2,9,4,14.2,1,Semi-Furnished,Yes,No,101.5,Mid-range
+Bengaluru,Apartment,1060,3,3,11,10,13.9,0,Unfurnished,Yes,No,128.6,Mid-range
+Mumbai,Apartment,840,1,1,2,2,11.9,0,Semi-Furnished,Yes,No,113.7,Mid-range
+Pune,Independent House,1570,3,4,6,1,18.0,1,Semi-Furnished,Yes,No,156.2,Mid-range
+Hyderabad,Independent House,2300,4,5,29,1,7.0,0,Semi-Furnished,No,No,155.4,Mid-range
+Ahmedabad,Apartment,1320,2,3,16,1,6.1,0,Semi-Furnished,Yes,No,127.9,Mid-range
+Bengaluru,Apartment,1280,2,1,7,20,28.0,1,Unfurnished,Yes,Yes,84.8,Budget
+Hyderabad,Apartment,1020,1,1,14,4,6.5,2,Furnished,Yes,No,102.7,Mid-range
+Pune,Villa,3120,6,5,20,1,4.2,3,Furnished,No,Yes,259.9,Premium
+Ahmedabad,Apartment,890,2,3,7,2,8.8,1,Semi-Furnished,Yes,Yes,89.9,Budget
+Mumbai,Apartment,1010,2,2,16,3,11.0,1,Semi-Furnished,Yes,No,130.8,Mid-range
+Pune,Apartment,1420,2,1,14,7,18.0,1,Semi-Furnished,No,Yes,117.1,Mid-range
+Bengaluru,Apartment,1390,3,3,3,2,8.1,1,Semi-Furnished,Yes,Yes,151.8,Mid-range
+Ahmedabad,Apartment,780,2,1,7,4,8.0,0,Semi-Furnished,Yes,No,77.3,Budget
+Mumbai,Independent House,1420,3,2,24,1,10.3,1,Semi-Furnished,No,No,147.0,Mid-range
+Ahmedabad,Apartment,1140,1,2,28,6,7.2,2,Unfurnished,No,No,51.0,Budget
+Ahmedabad,Villa,3750,6,5,16,1,3.7,3,Unfurnished,No,Yes,295.2,Premium
+Mumbai,Apartment,470,1,1,5,16,4.5,0,Semi-Furnished,No,No,119.0,Mid-range
+Mumbai,Independent House,1930,4,4,1,1,21.0,1,Semi-Furnished,Yes,No,228.0,Premium
+Ahmedabad,Independent House,1180,2,2,5,1,15.8,1,Unfurnished,No,No,94.6,Budget
+Hyderabad,Villa,2450,5,5,3,2,10.1,3,Unfurnished,Yes,No,258.0,Premium
+Bengaluru,Apartment,980,2,3,26,10,14.2,0,Semi-Furnished,No,No,94.4,Budget
+Mumbai,Apartment,960,2,1,2,5,16.0,2,Semi-Furnished,No,No,117.1,Mid-range
+Pune,Apartment,920,2,2,3,1,6.8,2,Semi-Furnished,No,No,100.5,Mid-range
+Hyderabad,Apartment,1100,3,4,10,6,5.1,1,Semi-Furnished,Yes,Yes,164.1,Mid-range
+Bengaluru,Apartment,920,1,1,9,7,19.7,1,Furnished,No,Yes,67.5,Budget
+Bengaluru,Villa,2000,4,5,24,1,2.2,2,Unfurnished,Yes,No,234.3,Premium
+Bengaluru,Villa,3230,6,5,13,2,14.3,2,Furnished,No,No,306.5,Premium
+Hyderabad,Apartment,1350,3,3,8,2,11.5,2,Unfurnished,Yes,No,147.0,Mid-range
+Ahmedabad,Apartment,1380,3,4,20,4,18.5,2,Semi-Furnished,No,No,97.9,Budget
+Mumbai,Independent House,1110,3,3,6,1,14.6,1,Unfurnished,Yes,No,170.2,Mid-range
+Mumbai,Villa,2960,6,5,25,0,14.1,3,Unfurnished,No,No,303.5,Premium
+Bengaluru,Apartment,1320,3,4,4,1,5.5,1,Unfurnished,Yes,No,133.2,Mid-range
+Ahmedabad,Apartment,760,1,1,9,9,16.4,0,Unfurnished,Yes,Yes,41.6,Budget
+Ahmedabad,Independent House,1800,3,2,1,2,13.3,1,Furnished,No,No,115.9,Mid-range
+Bengaluru,Apartment,1060,2,2,17,2,6.0,0,Semi-Furnished,No,Yes,134.0,Mid-range
+Ahmedabad,Apartment,1710,4,5,10,9,11.6,2,Furnished,Yes,No,156.7,Mid-range
+Mumbai,Villa,3860,6,5,25,0,4.8,2,Semi-Furnished,Yes,No,347.7,Premium
+Pune,Villa,1880,4,4,7,2,9.3,3,Semi-Furnished,Yes,No,219.0,Premium
+Bengaluru,Villa,4000,6,5,2,1,34.8,3,Unfurnished,Yes,Yes,348.1,Premium
+Mumbai,Independent House,1390,2,3,12,2,5.3,1,Semi-Furnished,No,No,199.5,Premium
+Pune,Apartment,1420,4,3,6,4,3.7,1,Semi-Furnished,Yes,Yes,135.6,Mid-range
+Pune,Apartment,1420,3,2,15,3,4.5,1,Furnished,Yes,Yes,86.6,Budget
+Hyderabad,Apartment,770,1,2,4,6,9.2,2,Furnished,Yes,No,108.1,Mid-range
+Hyderabad,Apartment,1260,3,3,22,1,15.3,1,Unfurnished,No,No,70.6,Budget
+Pune,Apartment,1060,2,3,9,6,10.5,0,Semi-Furnished,Yes,No,108.2,Mid-range
+Hyderabad,Apartment,1280,3,3,8,5,4.0,0,Semi-Furnished,Yes,No,141.8,Mid-range
+Mumbai,Apartment,1180,2,3,21,5,15.2,1,Semi-Furnished,No,No,153.3,Mid-range
+Hyderabad,Independent House,2340,4,4,17,1,2.7,0,Unfurnished,Yes,No,222.3,Premium
+Ahmedabad,Apartment,1120,2,3,5,12,4.3,0,Semi-Furnished,No,Yes,120.7,Mid-range
+Pune,Apartment,1040,1,2,17,2,7.0,0,Semi-Furnished,No,No,103.1,Mid-range
+Pune,Apartment,1460,3,2,14,3,19.3,1,Unfurnished,No,No,112.0,Mid-range
+Ahmedabad,Apartment,1290,3,4,8,4,10.8,0,Semi-Furnished,Yes,Yes,137.8,Mid-range
+Ahmedabad,Independent House,2130,5,5,16,0,11.1,1,Unfurnished,No,No,155.0,Mid-range
+Bengaluru,Apartment,880,2,1,22,5,4.1,1,Furnished,Yes,No,81.0,Budget
+Pune,Apartment,760,1,1,8,1,7.5,1,Unfurnished,Yes,No,110.6,Mid-range
+Mumbai,Independent House,1540,3,3,8,1,17.6,0,Unfurnished,Yes,Yes,192.4,Premium
+Pune,Apartment,900,3,2,8,5,12.7,1,Unfurnished,Yes,Yes,117.2,Mid-range
+Ahmedabad,Apartment,1360,3,3,5,12,15.5,0,Furnished,No,No,87.8,Budget
+Bengaluru,Apartment,1420,2,3,8,3,10.1,1,Semi-Furnished,Yes,No,154.3,Mid-range
+Mumbai,Apartment,1050,2,2,8,7,17.7,1,Unfurnished,Yes,No,92.5,Budget
+Pune,Independent House,2440,4,3,7,0,4.1,1,Unfurnished,Yes,Yes,204.4,Premium
+Ahmedabad,Apartment,1550,2,2,7,2,9.0,0,Semi-Furnished,No,No,89.6,Budget
+Ahmedabad,Apartment,1180,2,1,3,8,13.9,1,Semi-Furnished,Yes,No,88.3,Budget
+Hyderabad,Apartment,830,2,3,18,6,3.2,0,Unfurnished,No,Yes,106.8,Mid-range
+Hyderabad,Apartment,1620,2,1,6,3,1.6,1,Furnished,Yes,Yes,137.1,Mid-range
+Pune,Apartment,1080,2,3,23,8,28.0,0,Unfurnished,No,Yes,72.3,Budget
+Ahmedabad,Independent House,1860,4,4,4,2,10.9,1,Semi-Furnished,Yes,Yes,191.9,Premium
+Hyderabad,Apartment,990,2,1,26,2,3.0,1,Unfurnished,No,Yes,120.9,Mid-range
+Mumbai,Apartment,810,2,2,7,4,10.7,1,Semi-Furnished,Yes,Yes,160.9,Mid-range
+Bengaluru,Apartment,620,1,1,17,3,4.4,1,Semi-Furnished,Yes,Yes,85.4,Budget
+Hyderabad,Apartment,1310,3,4,10,7,5.5,1,Semi-Furnished,No,No,104.5,Mid-range
+Ahmedabad,Apartment,840,1,1,3,4,19.7,2,Semi-Furnished,Yes,No,86.4,Budget
+Pune,Independent House,3180,6,5,3,2,7.1,1,Furnished,No,No,274.4,Premium
+Pune,Independent House,1310,2,2,5,0,7.1,2,Furnished,No,No,136.4,Mid-range
+Bengaluru,Apartment,690,1,1,6,7,4.3,1,Semi-Furnished,No,Yes,71.8,Budget
+Mumbai,Apartment,1270,3,2,9,1,8.2,2,Semi-Furnished,No,No,144.3,Mid-range
+Mumbai,Villa,3640,6,5,11,1,11.3,3,Furnished,No,No,371.5,Premium
+Mumbai,Apartment,1120,2,2,8,3,7.1,1,Unfurnished,No,No,146.8,Mid-range
+Mumbai,Apartment,1290,3,4,11,1,32.4,1,Unfurnished,Yes,Yes,116.8,Mid-range
+Mumbai,Apartment,490,1,1,12,9,5.0,2,Unfurnished,Yes,Yes,137.6,Mid-range
+Ahmedabad,Independent House,1500,2,3,8,1,5.0,1,Furnished,No,No,103.0,Mid-range
+Ahmedabad,Independent House,1320,2,1,14,0,8.0,1,Unfurnished,Yes,Yes,129.0,Mid-range
+Pune,Apartment,470,1,1,16,8,30.1,0,Unfurnished,Yes,Yes,30.7,Budget
+Hyderabad,Villa,2860,5,5,13,1,15.7,2,Semi-Furnished,Yes,Yes,262.4,Premium
+Ahmedabad,Apartment,400,1,1,13,3,7.0,0,Unfurnished,Yes,No,41.2,Budget
+Mumbai,Apartment,660,1,1,10,4,7.0,1,Unfurnished,No,No,112.5,Mid-range
+Hyderabad,Apartment,920,2,3,19,5,4.9,0,Semi-Furnished,Yes,Yes,127.1,Mid-range
+Hyderabad,Apartment,830,1,1,9,9,7.8,1,Unfurnished,No,No,70.2,Budget
+Ahmedabad,Apartment,1230,2,3,5,20,8.9,1,Furnished,No,No,105.8,Mid-range
+Pune,Apartment,1200,2,2,9,14,15.2,1,Unfurnished,Yes,Yes,101.9,Mid-range
+Ahmedabad,Apartment,1390,3,4,3,4,13.3,1,Furnished,Yes,No,124.6,Mid-range
+Mumbai,Independent House,2140,4,5,3,1,7.6,0,Semi-Furnished,No,Yes,280.7,Premium
+Hyderabad,Apartment,1480,3,4,16,13,23.6,1,Unfurnished,Yes,No,102.6,Mid-range
+Bengaluru,Apartment,1100,2,1,23,4,6.4,2,Unfurnished,Yes,No,111.6,Mid-range
+Pune,Apartment,1200,2,2,7,3,3.6,1,Semi-Furnished,Yes,No,98.3,Budget
+Pune,Apartment,1270,2,1,17,9,11.7,0,Semi-Furnished,No,No,44.5,Budget
+Pune,Independent House,1860,3,2,1,2,18.8,0,Unfurnished,No,Yes,149.0,Mid-range
+Bengaluru,Independent House,1620,3,3,13,1,9.8,1,Furnished,Yes,No,179.3,Premium
+Bengaluru,Independent House,1650,3,3,9,0,4.2,2,Semi-Furnished,No,No,171.1,Mid-range
+Ahmedabad,Apartment,830,1,1,26,1,11.1,2,Furnished,No,No,17.6,Budget
+Mumbai,Apartment,1240,2,3,8,0,12.0,1,Unfurnished,Yes,No,159.4,Mid-range
+Ahmedabad,Apartment,1070,1,1,4,16,12.8,1,Unfurnished,Yes,Yes,85.2,Budget
+Mumbai,Apartment,880,1,1,2,5,11.2,0,Semi-Furnished,No,Yes,117.5,Mid-range
+Ahmedabad,Apartment,880,2,3,9,3,20.3,0,Unfurnished,Yes,Yes,39.7,Budget
+Pune,Apartment,700,1,2,10,3,4.8,2,Unfurnished,Yes,No,74.7,Budget
+Mumbai,Apartment,1420,2,1,8,4,1.3,1,Unfurnished,Yes,No,177.8,Premium
+Ahmedabad,Apartment,1130,3,3,17,3,2.7,1,Unfurnished,No,No,86.0,Budget
+Pune,Apartment,820,1,1,22,2,4.1,1,Semi-Furnished,No,Yes,57.7,Budget
+Hyderabad,Independent House,2160,4,4,7,0,16.9,1,Unfurnished,Yes,Yes,193.1,Premium
+Pune,Villa,2490,5,5,2,0,8.2,3,Furnished,Yes,Yes,295.1,Premium
+Bengaluru,Apartment,640,2,3,11,9,24.7,2,Unfurnished,No,No,49.7,Budget
+Mumbai,Villa,3360,6,5,19,2,4.6,3,Semi-Furnished,Yes,No,350.8,Premium
+Mumbai,Apartment,920,2,3,7,17,24.4,1,Semi-Furnished,No,No,149.6,Mid-range
+Pune,Villa,2580,4,5,13,2,5.5,2,Semi-Furnished,No,No,219.3,Premium
+Hyderabad,Villa,2820,6,5,3,2,8.9,2,Furnished,No,No,297.2,Premium
+Pune,Apartment,1480,2,2,11,6,3.0,1,Furnished,Yes,Yes,173.1,Mid-range
+Pune,Independent House,1810,3,2,13,1,22.5,0,Unfurnished,Yes,Yes,132.2,Mid-range
+Ahmedabad,Villa,2140,4,4,11,1,9.6,3,Semi-Furnished,No,Yes,202.2,Premium
+Mumbai,Villa,3100,5,4,30,0,33.3,2,Furnished,Yes,Yes,311.3,Premium
+Mumbai,Villa,2530,5,5,23,1,19.3,2,Unfurnished,Yes,No,266.9,Premium
+Bengaluru,Apartment,1720,4,5,15,3,8.7,1,Semi-Furnished,No,No,119.4,Mid-range
+Hyderabad,Apartment,1100,2,2,18,7,6.1,0,Unfurnished,No,No,79.0,Budget
+Hyderabad,Independent House,790,1,2,11,1,17.3,1,Semi-Furnished,Yes,No,96.5,Budget
+Hyderabad,Apartment,1220,1,1,9,11,10.3,0,Semi-Furnished,Yes,No,108.5,Mid-range
+Hyderabad,Apartment,1740,3,4,6,5,5.9,1,Semi-Furnished,No,No,135.0,Mid-range
+Pune,Apartment,1620,3,3,3,5,10.8,0,Furnished,No,No,128.7,Mid-range
+Ahmedabad,Apartment,1700,3,3,24,5,2.4,1,Semi-Furnished,Yes,No,133.9,Mid-range
+Ahmedabad,Apartment,760,2,3,31,10,12.9,1,Furnished,Yes,Yes,67.3,Budget
+Mumbai,Independent House,2210,4,4,9,0,14.5,1,Semi-Furnished,No,No,201.6,Premium
+Hyderabad,Apartment,860,2,2,9,2,4.5,2,Semi-Furnished,Yes,No,122.9,Mid-range
+Mumbai,Independent House,1900,4,4,14,1,20.6,1,Semi-Furnished,No,Yes,208.4,Premium
+Ahmedabad,Independent House,1230,2,2,8,2,18.0,1,Semi-Furnished,No,Yes,116.3,Mid-range
+Hyderabad,Apartment,890,2,3,4,10,12.2,0,Furnished,Yes,No,81.3,Budget
+Ahmedabad,Apartment,880,2,2,3,6,5.3,1,Unfurnished,Yes,No,73.8,Budget
+Pune,Apartment,1400,3,3,30,5,15.0,1,Furnished,No,No,106.2,Mid-range
+Ahmedabad,Villa,3240,6,5,2,0,7.9,2,Semi-Furnished,No,No,268.4,Premium
+Ahmedabad,Independent House,1920,3,2,11,1,11.4,1,Semi-Furnished,Yes,No,118.6,Mid-range
+Mumbai,Apartment,650,1,1,2,15,15.9,0,Semi-Furnished,Yes,No,75.5,Budget
+Pune,Apartment,1000,2,1,8,5,3.7,1,Semi-Furnished,Yes,Yes,134.9,Mid-range
+Hyderabad,Apartment,850,1,1,7,2,3.0,0,Semi-Furnished,Yes,No,89.3,Budget
+Hyderabad,Apartment,1390,3,3,3,6,7.4,1,Semi-Furnished,No,No,147.4,Mid-range
+Pune,Villa,3450,6,5,14,1,29.9,3,Unfurnished,No,No,274.2,Premium
+Hyderabad,Independent House,2280,5,5,4,0,34.1,2,Semi-Furnished,No,No,187.2,Premium
+Ahmedabad,Apartment,850,2,1,2,2,12.7,2,Semi-Furnished,No,No,54.5,Budget
+Mumbai,Independent House,570,1,1,15,1,18.4,1,Semi-Furnished,Yes,No,122.8,Mid-range
+Bengaluru,Apartment,520,2,2,7,8,9.9,1,Semi-Furnished,Yes,No,114.4,Mid-range
+Bengaluru,Independent House,2440,5,5,5,1,10.8,1,Unfurnished,Yes,Yes,239.3,Premium
+Hyderabad,Apartment,970,2,1,16,1,8.9,0,Semi-Furnished,Yes,No,111.3,Mid-range
+Ahmedabad,Apartment,850,2,1,3,10,19.7,2,Semi-Furnished,No,Yes,39.7,Budget
+Mumbai,Villa,3700,6,5,2,1,24.9,2,Semi-Furnished,No,No,313.9,Premium
+Pune,Apartment,1520,3,3,21,3,10.6,0,Semi-Furnished,No,Yes,132.3,Mid-range
+Ahmedabad,Independent House,1810,3,4,27,0,10.8,2,Semi-Furnished,No,No,113.2,Mid-range
+Pune,Villa,2640,5,5,8,1,9.2,2,Semi-Furnished,Yes,No,291.0,Premium
+Bengaluru,Apartment,1060,3,3,8,3,25.3,1,Unfurnished,Yes,Yes,132.8,Mid-range
+Hyderabad,Apartment,1170,2,1,16,1,17.0,1,Unfurnished,No,No,95.4,Budget
+Bengaluru,Independent House,2520,5,5,19,2,5.2,0,Semi-Furnished,No,No,232.0,Premium
+Bengaluru,Apartment,1240,1,1,4,2,29.4,0,Unfurnished,Yes,Yes,76.3,Budget
+Ahmedabad,Apartment,1340,3,3,7,4,1.9,1,Unfurnished,Yes,No,80.6,Budget
+Mumbai,Apartment,1490,3,3,11,6,23.8,2,Unfurnished,Yes,No,185.5,Premium
+Pune,Independent House,1270,2,3,16,2,18.8,2,Unfurnished,No,No,77.0,Budget
+Hyderabad,Apartment,1350,4,3,14,5,10.6,1,Furnished,No,No,150.1,Mid-range
+Ahmedabad,Apartment,1000,2,2,13,5,10.5,2,Unfurnished,Yes,Yes,94.0,Budget
+Mumbai,Independent House,670,1,1,19,2,9.5,1,Unfurnished,No,Yes,123.6,Mid-range
+Pune,Apartment,400,1,1,9,4,5.4,1,Furnished,Yes,No,75.0,Budget
